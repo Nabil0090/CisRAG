@@ -1,0 +1,27 @@
+Metadata-Version: 2.4
+Name: cisrag
+Version: 0.1.0
+Summary: Confidence-routed agentic RAG for promoter and enhancer reasoning from raw DNA sequence
+Requires-Python: >=3.10
+License-File: LICENSE
+Requires-Dist: torch>=2.1.0
+Requires-Dist: transformers>=4.40.0
+Requires-Dist: datasets>=2.18.0
+Requires-Dist: genomic-benchmarks>=0.0.9
+Requires-Dist: faiss-cpu>=1.8.0
+Requires-Dist: sentence-transformers>=2.6.0
+Requires-Dist: langchain>=0.1.16
+Requires-Dist: langchain-community>=0.0.34
+Requires-Dist: openai>=1.20.0
+Requires-Dist: pandas>=2.2.0
+Requires-Dist: numpy>=1.26.0
+Requires-Dist: scikit-learn>=1.4.0
+Requires-Dist: pyyaml>=6.0
+Requires-Dist: python-dotenv>=1.0.0
+Requires-Dist: biopython>=1.83
+Requires-Dist: tqdm>=4.66.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: ruff>=0.4.0; extra == "dev"
+Requires-Dist: jupyter>=1.0; extra == "dev"
+Dynamic: license-file

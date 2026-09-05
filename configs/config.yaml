@@ -1,0 +1,19 @@
+project:
+  name: cisrag
+  seed: 42
+
+paths:
+  data_raw: data/raw
+  data_processed: data/processed
+  data_eval: data/eval
+  vectorstore: data/vectorstore
+  models: models
+  results: experiments/results
+  logs: experiments/logs
+
+defaults:
+  - model: omni_dna
+  - retrieval: kb
+  - retrieval_motif: motif
+  - routing: thresholds
+  - pipeline: llm

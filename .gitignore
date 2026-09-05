@@ -1,0 +1,17 @@
+cisrag_env/
+cisrag_train_env/
+__pycache__/
+*.py[cod]
+.env
+
+data/raw/
+data/processed/
+data/vectorstore/
+models/
+*.safetensors
+*.bin
+*.pt
+
+.ipynb_checkpoints/
+experiments/logs/
+.DS_Store

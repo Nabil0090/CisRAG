@@ -1,0 +1,4 @@
+
+vectorstore_dir: data/vectorstore
+top_k: 5
+t2_sequence: 0.93

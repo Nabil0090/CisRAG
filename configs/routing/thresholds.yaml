@@ -1,0 +1,4 @@
+# placeholders — calibrated in Stage 7, do not hand-tune
+T1: 0.85   # Omni-DNA confidence floor
+T2: 0.70   # KB similarity floor
+escalation_budget: 1
