@@ -8,7 +8,7 @@ from cisrag.utils.logging import get_logger
 
 log = get_logger("b2_qwen")
 
-MODEL_NAME = "qwen2.5:3b-instruct"
+MODEL_NAME = "qwen2.5:7b-instruct"
 CHECKPOINT_EVERY = 50
 
 

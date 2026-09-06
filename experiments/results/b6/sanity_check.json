@@ -1,0 +1,840 @@
+[
+  {
+    "id": "item_00440",
+    "type": "A",
+    "question": "Classify this sequence: promoter, enhancer, or neither?",
+    "sequence": "GCGCAGGGAGCAGAGGCTGGACCGTCCTCTGTCAGTTCCCTCGTTCCCCTGGAGTGGAGCTCTGAGCCCTGGGACCACAGAGTTGGCTGTTACACTGGAAACACTGATCAGACCTTTGGACTCAGCTGAGGTAAGGCTGGAGAAGCCAATTGACTCAGATGAAATACCCCAGGCATAAAATCACAAAAGAGTTTTTGTTAGATGCTGGTTGGGAGGGAGTGGCTCCAGAGATCTGGGAAAAGAGCAGGCCGGCCGGCAATAGAGACATGAGGGAAAGGCAGGAACTTTGCCTAGAATGGGGGCCAGGGGTTGCCAGCACCCGCCTTGGTGGGACAGAGAATTGAGTCAAGATTCTTATCTCACCTCCACTATGATCCTTTTTTCATTCCACAGATATTCACTGAGTGCATAGTGTGTGCGCCAGGCCCTGTTCTGGGAGATGACAGGCAAGGCCACTGACTTCGTGGAGCTCGCCCCCTAACGGTGAAGACAAACAGTGA",
+    "routing": {
+      "capabilities_used": [
+        "SeqCls",
+        "AnnLookup"
+      ],
+      "escalations_used": 1
+    },
+    "raw_evidence": {
+      "seqcls": {
+        "label": "dual",
+        "confidence": 0.8511878848075867,
+        "escalate": true
+      },
+      "annlookup": {
+        "abstained": true,
+        "gene": null,
+        "type": null,
+        "similarity": 0.7863107919692993
+      },
+      "motifscan": null
+    },
+    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to low confidence or a dual signal. AnnLookup found no annotated match.\n\n### Answer\n- Classification: dual\n- Confidence: 0.851\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
+    "parsed": {
+      "classification": "dual",
+      "confidence": "0.851",
+      "gene": "Unknown \u2014 no annotated match found",
+      "function": "Unknown \u2014 no annotated match found",
+      "motif": null
+    }
+  },
+  {
+    "id": "item_00493",
+    "type": "A",
+    "question": "Classify this sequence: promoter, enhancer, or neither?",
+    "sequence": "TTAGCATGAATCATTTTTCAAGGAAGAAAGTATATTGTGACACTGATTTTAACACAATTTCTTTATAATCATTTAATTACCCACTTAGAATCATGCATGTACGCATTTAGCCAACATTTTCAAAGGGGCTACTAAATACAAAACACTTAGCTTGGCAATGTAGGAGGTTGGGTTTTCTAATCCCAAAAAACGATCAAGTTACAATAGAAGATACTCCTAACATTCCCAAGAAGTACTTCTCCACACCAGAAGAGTGCATTGGCTAACATAAGTAAATGTAGAAGCCCTTGTATAACCTGTTGCCAGATTCAAGCACATCCATCTCCTGCCTTCCTGCACAGCCTAACGTTGCCTGAACCTTCTCCCATAGGAGAACACAGACTCATGCTGTCTCAGACTTTACTAGATAATATTAAGATAAGTTTTTCTGACTTCAGTGCTGTGATATTTAACAAAATGCTGAGAAAATTAAGAAAATGTTATCTACTAACTAGAGGGCA",
+    "routing": {
+      "capabilities_used": [
+        "SeqCls"
+      ],
+      "escalations_used": 0
+    },
+    "raw_evidence": {
+      "seqcls": {
+        "label": "pro",
+        "confidence": 0.9921836256980896,
+        "escalate": false
+      },
+      "annlookup": null,
+      "motifscan": null
+    },
+    "raw_response": "### Reasoning\nSeqCls classified the sequence as a promoter with high confidence.\n\n### Answer\n- Classification: promoter\n- Confidence: 0.992\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
+    "parsed": {
+      "classification": "promoter",
+      "confidence": "0.992",
+      "gene": null,
+      "function": null,
+      "motif": null
+    }
+  },
+  {
+    "id": "item_00267",
+    "type": "A",
+    "question": "Classify this sequence: promoter, enhancer, or neither?",
+    "sequence": "ACCTTCACAGAGGGAACCCCCGGTGGCCCGGCTCCCCACTCCTAACCTTTTGCCGACCCCTGCAGTCTCCTGGAACAGCCCCATCCCCGGGAGCCCCCTCTGGCTCCCAGACTAAGAAACTGTTCTTGGGCTACGTTATCTTCTCCCCTAACTCTCCACCCAGCCCCCTCATTCTCTCCAGATGTGGAGACCTCCACACCCTCTCCAGAGCCCCTAAAGCTCCTCTCCACTGCTCAGCCAGACACTAGGTG",
+    "routing": {
+      "capabilities_used": [
+        "SeqCls"
+      ],
+      "escalations_used": 0
+    },
+    "raw_evidence": {
+      "seqcls": {
+        "label": "enh",
+        "confidence": 0.8704614043235779,
+        "escalate": false
+      },
+      "annlookup": null,
+      "motifscan": null
+    },
+    "raw_response": "### Reasoning\nThe SeqCls component classified the sequence as an enhancer with a confidence of 0.870.\n\n### Answer\n- Classification: enhancer\n- Confidence: 0.870\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
+    "parsed": {
+      "classification": "enhancer",
+      "confidence": "0.870",
+      "gene": null,
+      "function": null,
+      "motif": null
+    }
+  },
+  {
+    "id": "item_00199",
+    "type": "A",
+    "question": "Classify this sequence: promoter, enhancer, or neither?",
+    "sequence": "TTCTGCTAGTTAGCTCCCGTGGTTTTATAGCAGCCCAGGCGAAGGAAGGAGACCCCCCCCAGCTCCTGGCTTCTGTTCAGGGAAAGGGGGCCAGAGCCCCTCCTGATCTGTCCACACACCTGCTCTGTGCCTTGGCTGAGGCCCCTGCAGCTCTACAAGGCAGGCATTCTGCTGGATAGGCCAAGCAGGGTCACTCTGACACCCAGGTTTCCACCCCAAGGCATGGCACAATGCTGGCCTCCTGTGGGTGG",
+    "routing": {
+      "capabilities_used": [
+        "SeqCls"
+      ],
+      "escalations_used": 0
+    },
+    "raw_evidence": {
+      "seqcls": {
+        "label": "enh",
+        "confidence": 0.8921533823013306,
+        "escalate": false
+      },
+      "annlookup": null,
+      "motifscan": null
+    },
+    "raw_response": "### Reasoning\nSeqCls classified the sequence as enhancer with a confidence of 0.892.\n\n### Answer\n- Classification: enhancer\n- Confidence: 0.892\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
+    "parsed": {
+      "classification": "enhancer",
+      "confidence": "0.892",
+      "gene": null,
+      "function": null,
+      "motif": null
+    }
+  },
+  {
+    "id": "item_00407",
+    "type": "A",
+    "question": "Classify this sequence: promoter, enhancer, or neither?",
+    "sequence": "ATGTCTACATTGGGAAAACAGGAAATGTTATTTCCGGTTTGCTGAAATTAATTGCATGACATACCAATGAGAAGTCTTTTTTTTTTTTTTTCCAGCCTTTTAGATTTAGGGGGTACATGTGGAGTTTGTTACCTGATGTATTGCTGAAGTCTATTTTTTAATTAAATGATTCCAGAGAGCTTTAAGAAGGCAATACTTATGTAGGCACAAGTATGTAACTACACTCTTCTGTAAACCAGTTATAGACTGAAAGTATAAGAACATGGCAAAGTTTATTATCTGAATTAGAAATTAAGAGGGAGTTTCTGCTAGGTTCAGTGTGGATTGGATTACACTGAAGGACTGCATAAGAAGTTTCTTCACAAACCTCTTTTTGAGAAAGTGCTGCATTGTCACTGTAGGTAGAAGAGATCCTGATATATTTCTATTAACAAACCCTGTTTTATAGAGATAAAGGTGGGAGGCAAGACAGAGAAGAGGAGAGAGAATGGTTAACATTT",
+    "routing": {
+      "capabilities_used": [
+        "SeqCls",
+        "AnnLookup"
+      ],
+      "escalations_used": 1
+    },
+    "raw_evidence": {
+      "seqcls": {
+        "label": "dual",
+        "confidence": 0.6768742203712463,
+        "escalate": true
+      },
+      "annlookup": {
+        "abstained": true,
+        "gene": null,
+        "type": null,
+        "similarity": 0.7932266592979431
+      },
+      "motifscan": null
+    },
+    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence as dual with a confidence of 0.677, and AnnLookup found no annotated match.\n\n### Answer\n- Classification: dual\n- Confidence: 0.677\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
+    "parsed": {
+      "classification": "dual",
+      "confidence": "0.677",
+      "gene": "Unknown \u2014 no annotated match found",
+      "function": "Unknown \u2014 no annotated match found",
+      "motif": null
+    }
+  },
+  {
+    "id": "item_01266",
+    "type": "B",
+    "question": "What is known about the regulatory role of gene RABL2A?",
+    "sequence": null,
+    "routing": {
+      "capabilities_used": [
+        "AnnLookup"
+      ],
+      "escalations_used": 0
+    },
+    "raw_evidence": {
+      "seqcls": null,
+      "annlookup": {
+        "abstained": true,
+        "gene": null,
+        "type": null,
+        "similarity": 0.0
+      },
+      "motifscan": null
+    },
+    "raw_response": "### Reasoning\nAnnLookup found no annotated match for gene RABL2A.\n\n### Answer\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found",
+    "parsed": {
+      "classification": null,
+      "confidence": null,
+      "gene": "Unknown \u2014 no annotated match found",
+      "function": "Unknown \u2014 no annotated match found",
+      "motif": null
+    }
+  },
+  {
+    "id": "item_01173",
+    "type": "B",
+    "question": "What is known about the regulatory role of gene TLX2?",
+    "sequence": null,
+    "routing": {
+      "capabilities_used": [
+        "AnnLookup"
+      ],
+      "escalations_used": 0
+    },
+    "raw_evidence": {
+      "seqcls": null,
+      "annlookup": {
+        "abstained": true,
+        "gene": null,
+        "type": null,
+        "similarity": 0.0
+      },
+      "motifscan": null
+    },
+    "raw_response": "### Reasoning\nAnnLookup found no annotated match for gene TLX2.\n\n### Answer\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found",
+    "parsed": {
+      "classification": null,
+      "confidence": null,
+      "gene": "Unknown \u2014 no annotated match found",
+      "function": "Unknown \u2014 no annotated match found",
+      "motif": null
+    }
+  },
+  {
+    "id": "item_00634",
+    "type": "B",
+    "question": "What is known about the regulatory role of gene SIX4?",
+    "sequence": null,
+    "routing": {
+      "capabilities_used": [
+        "AnnLookup"
+      ],
+      "escalations_used": 0
+    },
+    "raw_evidence": {
+      "seqcls": null,
+      "annlookup": {
+        "abstained": false,
+        "gene": "SIX4",
+        "type": "promoter",
+        "similarity": 1.0
+      },
+      "motifscan": null
+    },
+    "raw_response": "### Reasoning\nThe gene SIX4 was queried and found to be a promoter. No other components were evaluated.\n\n### Answer\n- Classification: promoter\n- Confidence: 1.000\n- Gene: SIX4\n- Function: This gene encodes a member of the homeobox family, subfamily SIX. The drosophila homolog is a nuclear homeoprotein required for eye development. Studies in mouse show that this gene product functions as a transcription factor, and may have a role in the differentiation or maturation of neuronal cells. [provided by RefSeq, May 2010]\n- Motif: Unknown",
+    "parsed": {
+      "classification": null,
+      "confidence": null,
+      "gene": "SIX4",
+      "function": "This gene encodes a member of the homeobox family, subfamily SIX. The drosophila homolog is a nuclear homeoprotein required for eye development. Studies in mouse show that this gene product functions as a transcription factor, and may have a role in the differentiation or maturation of neuronal cells. [provided by RefSeq, May 2010]",
+      "motif": null
+    }
+  },
+  {
+    "id": "item_00717",
+    "type": "B",
+    "question": "What is known about the regulatory role of gene TRPS1?",
+    "sequence": null,
+    "routing": {
+      "capabilities_used": [
+        "AnnLookup"
+      ],
+      "escalations_used": 0
+    },
+    "raw_evidence": {
+      "seqcls": null,
+      "annlookup": {
+        "abstained": false,
+        "gene": "TRPS1",
+        "type": "promoter",
+        "similarity": 1.0
+      },
+      "motifscan": null
+    },
+    "raw_response": "### Reasoning\nThe sequence was not evaluated, but AnnLookup provided detailed information about the gene TRPS1.\n\n### Answer\n- Classification: promoter\n- Confidence: 1.000\n- Gene: TRPS1\n- Function: This gene encodes a transcription factor that represses GATA-regulated genes and binds to a dynein light chain protein.\n- Motif: Unknown",
+    "parsed": {
+      "classification": null,
+      "confidence": null,
+      "gene": "TRPS1",
+      "function": "This gene encodes a transcription factor that represses GATA-regulated genes and binds to a dynein light chain protein.",
+      "motif": null
+    }
+  },
+  {
+    "id": "item_01039",
+    "type": "B",
+    "question": "What is known about the regulatory role of gene ZNF518A?",
+    "sequence": null,
+    "routing": {
+      "capabilities_used": [
+        "AnnLookup"
+      ],
+      "escalations_used": 0
+    },
+    "raw_evidence": {
+      "seqcls": null,
+      "annlookup": {
+        "abstained": false,
+        "gene": "ZNF518A",
+        "type": "promoter",
+        "similarity": 1.0
+      },
+      "motifscan": null
+    },
+    "raw_response": "### Reasoning\nThe gene ZNF518A was queried in the AnnLookup component and found to be a promoter.\n\n### Answer\n- Classification: promoter\n- Confidence: 1.000\n- Gene: ZNF518A\n- Function: The protein encoded by this gene is a member of the krueppel C2H2-type zinc finger protein family. The encoded protein contains five zinc fingers and is likely a nuclear transcriptional regulator.\n- Motif: Unknown",
+    "parsed": {
+      "classification": null,
+      "confidence": null,
+      "gene": "ZNF518A",
+      "function": "The protein encoded by this gene is a member of the krueppel C2H2-type zinc finger protein family. The encoded protein contains five zinc fingers and is likely a nuclear transcriptional regulator.",
+      "motif": null
+    }
+  },
+  {
+    "id": "item_01637",
+    "type": "C-1",
+    "question": "1. Classify this sequence: promoter, enhancer, or neither?\n2. Which gene does this region belong to?",
+    "sequence": "CCCCCCGCGCTCCGCTCCGCCCCGGCCAGCGCCGCACACGAGGTTCCCGCCCGGCAGCCCTAGGAGCGTCACGTGGCGGGTCCCGAGGCCCCAGCGCACAGGCGCCTAGCCCGCCCTCTCACCCCGGCGCGCGCCCACCTGGCCTGCAGGAAGGAGGCGCCCAGCTGCGCGCCTGGGCCGCCCGTCGCTCCCAGGTGCTGCCGCC",
+    "routing": {
+      "capabilities_used": [
+        "SeqCls",
+        "AnnLookup"
+      ],
+      "escalations_used": 0
+    },
+    "raw_evidence": {
+      "seqcls": {
+        "label": "dual",
+        "confidence": 0.9782177805900574,
+        "escalate": true
+      },
+      "annlookup": {
+        "abstained": true,
+        "gene": null,
+        "type": null,
+        "similarity": 0.8851988911628723
+      },
+      "motifscan": null
+    },
+    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to low confidence or dual signal. AnnLookup found no annotated match.\n\n### Answer\n- Classification: dual\n- Confidence: 0.978\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
+    "parsed": {
+      "classification": "dual",
+      "confidence": "0.978",
+      "gene": "Unknown \u2014 no annotated match found",
+      "function": "Unknown \u2014 no annotated match found",
+      "motif": null
+    }
+  },
+  {
+    "id": "item_01485",
+    "type": "C-1",
+    "question": "1. Classify this sequence: promoter, enhancer, or neither?\n2. Which gene does this region belong to?",
+    "sequence": "TTCCGCGGGTCGCCAGCAGCCAGCACAGGCCGCAAACGGCGGTCCGCAGAGCGGACCAACGGAGCCGACCCTCGCAGGCTTGGAGCCGGACGCGGCGGGGCAGAGCCCCCGAGGCTGCAGCTCGCCGGAACCCGCGGGAGGGCAGCCGGGCTGGGCGGAGCGCACAGCGCCACGGACCGACCGCGCAGGCTCTGCCGGCCACTTCCGGTGTCGCGCGGCGGCTCCCGGCAGGAGGCAGAGGGCACACCGCC",
+    "routing": {
+      "capabilities_used": [
+        "SeqCls",
+        "AnnLookup"
+      ],
+      "escalations_used": 0
+    },
+    "raw_evidence": {
+      "seqcls": {
+        "label": "dual",
+        "confidence": 0.9821358323097229,
+        "escalate": true
+      },
+      "annlookup": {
+        "abstained": false,
+        "gene": "FAM173A",
+        "type": "promoter",
+        "similarity": 1.0
+      },
+      "motifscan": null
+    },
+    "raw_response": "### Reasoning\nThe SeqCls output indicates a dual classification with high confidence, corroborated by AnnLookup which confirms the sequence as a promoter for the FAM173A gene.\n\n### Answer\n- Classification: dual\n- Confidence: 0.982\n- Gene: FAM173A\n- Function: Enables protein-lysine N-methyltransferase activity. Involved in peptidyl-lysine trimethylation. Located in mitochondrion.\n- Motif: Unknown",
+    "parsed": {
+      "classification": "dual",
+      "confidence": "0.982",
+      "gene": "FAM173A",
+      "function": "Enables protein-lysine N-methyltransferase activity. Involved in peptidyl-lysine trimethylation. Located in mitochondrion.",
+      "motif": null
+    }
+  },
+  {
+    "id": "item_01648",
+    "type": "C-1",
+    "question": "1. Classify this sequence: promoter, enhancer, or neither?\n2. Which gene does this region belong to?",
+    "sequence": "TAACAAGTATCTTTGGTGGAGCCCTTTTTATTCTAGGCAATCTACCTCCCTGGCACATCAGAACAATGGGGTTCCTGTGTTATCACAGAGGGAAGAGTGTGCTTTCAGTCAGAAAATCTGGAGCTTGAGCCTCAGCCAATCACCTCATTATAGTTAGTAA",
+    "routing": {
+      "capabilities_used": [
+        "SeqCls",
+        "AnnLookup"
+      ],
+      "escalations_used": 0
+    },
+    "raw_evidence": {
+      "seqcls": {
+        "label": "dual",
+        "confidence": 0.7196418046951294,
+        "escalate": true
+      },
+      "annlookup": {
+        "abstained": true,
+        "gene": null,
+        "type": null,
+        "similarity": 0.665197491645813
+      },
+      "motifscan": null
+    },
+    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence as dual with a confidence of 0.720, and AnnLookup found no annotated match.\n\n### Answer\n- Classification: dual\n- Confidence: 0.720\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
+    "parsed": {
+      "classification": "dual",
+      "confidence": "0.720",
+      "gene": "Unknown \u2014 no annotated match found",
+      "function": "Unknown \u2014 no annotated match found",
+      "motif": null
+    }
+  },
+  {
+    "id": "item_01300",
+    "type": "C-1",
+    "question": "1. Classify this sequence: promoter, enhancer, or neither?\n2. Which gene does this region belong to?",
+    "sequence": "TATCAACAGGACCAGCTGCTCTTCTGGGGGCGGGAAGGGAGTCAGGGAGGATGGAGATAGAAAGAGGGCGTGGCTCGTGCCTGGATTGTGCGTCCCTCTCCAGGGTAGAGAATTTGTATTCGACCCCTGAGACTGACATCACTGATGTCAGGGGAAAGGAGGTGGGAGTGGGGAGGGGGGTGTGGAGGGGGGAGGTTTTTGTTGAGGAGAGCGCGGCCGGAGAGCAGAGCTCCGGGACCCAGGTGACCGGG",
+    "routing": {
+      "capabilities_used": [
+        "SeqCls",
+        "AnnLookup"
+      ],
+      "escalations_used": 0
+    },
+    "raw_evidence": {
+      "seqcls": {
+        "label": "dual",
+        "confidence": 0.8623637557029724,
+        "escalate": true
+      },
+      "annlookup": {
+        "abstained": false,
+        "gene": "CELF3",
+        "type": "promoter",
+        "similarity": 1.0000005960464478
+      },
+      "motifscan": null
+    },
+    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to low confidence or dual signal, and AnnLookup confirmed it as a promoter for the CELF3 gene.\n\n### Answer\n- Classification: dual\n- Confidence: 0.862\n- Gene: CELF3\n- Function: Members of the CELF/BRUNOL protein family regulate pre-mRNA alternative splicing and may also be involved in mRNA editing, and translation.\n- Motif: Unknown",
+    "parsed": {
+      "classification": "dual",
+      "confidence": "0.862",
+      "gene": "CELF3",
+      "function": "Members of the CELF/BRUNOL protein family regulate pre-mRNA alternative splicing and may also be involved in mRNA editing, and translation.",
+      "motif": null
+    }
+  },
+  {
+    "id": "item_01587",
+    "type": "C-1",
+    "question": "1. Classify this sequence: promoter, enhancer, or neither?\n2. Which gene does this region belong to?",
+    "sequence": "TTATAACAGGGTCCTCTTATCAACCTGCATAGAGTCATGTGATGAGTCAAAGCCTATCAAAAGTTTCCATTCTTCTGATTAGAAACCATCATGAAACTGGATACATGGTTTACAGCAGGTCACTAATGTTGGAAAAAGTACAGAGTCCAGGGAAAGACTTGCTTGTAACTTTATGAATTCTGGATTTTTTTTTTTCCTTTGCTTTTTCTTAACTTTCACTAAGGGTTACTGTAGTCTGATGTGTCCTTCCC",
+    "routing": {
+      "capabilities_used": [
+        "SeqCls",
+        "AnnLookup"
+      ],
+      "escalations_used": 0
+    },
+    "raw_evidence": {
+      "seqcls": {
+        "label": "dual",
+        "confidence": 0.7142282724380493,
+        "escalate": true
+      },
+      "annlookup": {
+        "abstained": true,
+        "gene": null,
+        "type": null,
+        "similarity": 0.7345600128173828
+      },
+      "motifscan": null
+    },
+    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to low confidence or dual signal, and AnnLookup found no annotated match.\n\n### Answer\n- Classification: dual\n- Confidence: 0.714\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
+    "parsed": {
+      "classification": "dual",
+      "confidence": "0.714",
+      "gene": "Unknown \u2014 no annotated match found",
+      "function": "Unknown \u2014 no annotated match found",
+      "motif": null
+    }
+  },
+  {
+    "id": "item_01738",
+    "type": "C-2",
+    "question": "1. Classify this sequence: promoter, enhancer, or neither?\n2. Which TF binding motif is present? Options: FOXD2, Foxn1, NKX2-5, SP140L",
+    "sequence": "GAGGGTGCGCACGAGGTCGAGGCGAGTCCGCGGGGGAGGCGGGCAGAGCCTGAGCTCAGGTCTTTCTGCGTCTGGCGGAACGGGCCTGGGAGGGAGGTTTTGCCAGATACCAGGTGGACTAGGGTGAGCGCCCGAGGGCCGGGACGCACGCACGGGCCG",
+    "routing": {
+      "capabilities_used": [
+        "SeqCls",
+        "MotifScan",
+        "AnnLookup"
+      ],
+      "escalations_used": 1
+    },
+    "raw_evidence": {
+      "seqcls": {
+        "label": "dual",
+        "confidence": 0.9633556604385376,
+        "escalate": true
+      },
+      "annlookup": {
+        "abstained": false,
+        "gene": "DRD4",
+        "type": "enhancer",
+        "similarity": 1.0000003576278687
+      },
+      "motifscan": {
+        "hits": [
+          {
+            "motif_id": "MA1684.1",
+            "tf_name": "Foxn1",
+            "raw_score": 10.137482132547115,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.006413205069231949
+          },
+          {
+            "motif_id": "MA2571.1",
+            "tf_name": "ZNF800",
+            "raw_score": 8.851468053600934,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.006413205069231949
+          },
+          {
+            "motif_id": "MA2686.1",
+            "tf_name": "ZEB2",
+            "raw_score": 11.243940770936604,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.006413205069231949
+          }
+        ]
+      }
+    },
+    "raw_response": "### Reasoning\nThe SeqCls flagged this sequence for corroboration due to low confidence or dual signal, and the classification is dual. AnnLookup identified the sequence as an enhancer and provided a gene match. MotifScan found significant hits for Foxn1, ZNF800, and ZEB2.\n\n### Answer\n- Classification: dual\n- Confidence: 0.963\n- Gene: DRD4\n- Function: This gene encodes the D4 subtype of the dopamine receptor. The D4 subtype is a G-protein coupled receptor which inhibits adenylyl cyclase. It is a target for drugs which treat schizophrenia and Parkinson disease. Mutations in this gene have been associated with various behavioral phenotypes, including autonomic nervous system dysfunction, attention deficit/hyperactivity disorder, and the personali\n- Motif: Foxn1",
+    "parsed": {
+      "classification": "dual",
+      "confidence": "0.963",
+      "gene": "DRD4",
+      "function": "This gene encodes the D4 subtype of the dopamine receptor. The D4 subtype is a G-protein coupled receptor which inhibits adenylyl cyclase. It is a target for drugs which treat schizophrenia and Parkinson disease. Mutations in this gene have been associated with various behavioral phenotypes, including autonomic nervous system dysfunction, attention deficit/hyperactivity disorder, and the personali",
+      "motif": "Foxn1"
+    }
+  },
+  {
+    "id": "item_01835",
+    "type": "C-2",
+    "question": "1. Classify this sequence: promoter, enhancer, or neither?\n2. Which TF binding motif is present? Options: POU6F1, ETV7, BARHL2, Arnt",
+    "sequence": "AGCCGGAAAGAGGTGTCTCGTGGCGAGGCGGCACGCGCACGCTTGCGTGCGCGCCCCTTTTAGCGTCACGCGCTGAGGGACGCAGGAAGGCAAGTGGGCGGGGGAAGGCGCGAGAGCGAGCGCGAGAGGGAAAAGGAGGGAGGGGGTGGGGAAGAGGGAATCTTATATCACGTGACAGGGGCGGCGCGGCCCGGGGTGTCAGTGTGGAGGAGACTGAGGTAAAGTTGGGAGCGCAGCGGCGTTGGCGGCGG",
+    "routing": {
+      "capabilities_used": [
+        "SeqCls",
+        "MotifScan",
+        "AnnLookup"
+      ],
+      "escalations_used": 1
+    },
+    "raw_evidence": {
+      "seqcls": {
+        "label": "dual",
+        "confidence": 0.9488802552223206,
+        "escalate": true
+      },
+      "annlookup": {
+        "abstained": false,
+        "gene": "UBAP2L",
+        "type": "promoter",
+        "similarity": 1.0000005960464478
+      },
+      "motifscan": {
+        "hits": [
+          {
+            "motif_id": "MA0004.1",
+            "tf_name": "Arnt",
+            "raw_score": 11.355020125766407,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0009619807603847924
+          },
+          {
+            "motif_id": "MA1684.1",
+            "tf_name": "Foxn1",
+            "raw_score": 10.137482132547115,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0009619807603847924
+          },
+          {
+            "motif_id": "MA2326.1",
+            "tf_name": "IKZF2",
+            "raw_score": 11.865031711106159,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0009619807603847924
+          },
+          {
+            "motif_id": "MA0006.2",
+            "tf_name": "Ahr::Arnt",
+            "raw_score": 9.64068790799753,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0009619807603847924
+          },
+          {
+            "motif_id": "MA0259.2",
+            "tf_name": "ARNT::HIF1A",
+            "raw_score": 9.53055573187888,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0009619807603847924
+          }
+        ]
+      }
+    },
+    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration with low confidence, and the AnnLookup confirmed it as a promoter. MotifScan found significant hits for Arnt, among others.\n\n### Answer\n- Classification: promoter\n- Confidence: 0.949\n- Gene: UBAP2L\n- Function: Enables RNA binding activity. Involved in binding activity of sperm to zona pellucida; positive regulation of stress granule assembly; and stress granule assembly. Acts upstream of or within hematopoietic stem cell homeostasis. Part of PcG protein complex. [provided by Alliance of Genome Resources, Jul 2025]\n- Motif: Arnt",
+    "parsed": {
+      "classification": "promoter",
+      "confidence": "0.949",
+      "gene": "UBAP2L",
+      "function": "Enables RNA binding activity. Involved in binding activity of sperm to zona pellucida; positive regulation of stress granule assembly; and stress granule assembly. Acts upstream of or within hematopoietic stem cell homeostasis. Part of PcG protein complex. [provided by Alliance of Genome Resources, Jul 2025]",
+      "motif": "Arnt"
+    }
+  },
+  {
+    "id": "item_01837",
+    "type": "C-2",
+    "question": "1. Classify this sequence: promoter, enhancer, or neither?\n2. Which TF binding motif is present? Options: FOXO6, ZNF623, Nr1h3, Stat5b",
+    "sequence": "AATCTCCCATGCTACTACCGCATCCAGCGCCAGCGGGGAGTCGGTAGGTCAGTGCCCGCCCGGCCTCCTCGAGCGAGCCCCGGCGGCTGCAGAGATTTCTTGAGCGCCCGCGTACCTCTCCCCGGCCTCCCCAGCTTCCATTATACACGCCCTCGTT",
+    "routing": {
+      "capabilities_used": [
+        "SeqCls",
+        "MotifScan",
+        "AnnLookup"
+      ],
+      "escalations_used": 1
+    },
+    "raw_evidence": {
+      "seqcls": {
+        "label": "dual",
+        "confidence": 0.885654628276825,
+        "escalate": true
+      },
+      "annlookup": {
+        "abstained": false,
+        "gene": "ALDH7A1",
+        "type": "enhancer",
+        "similarity": 0.9999997019767761
+      },
+      "motifscan": {
+        "hits": [
+          {
+            "motif_id": "MA2337.1",
+            "tf_name": "Nr1h3",
+            "raw_score": 11.158767193918935,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0032066025346159746
+          },
+          {
+            "motif_id": "MA1996.2",
+            "tf_name": "Nr1H2",
+            "raw_score": 11.661234257714234,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0032066025346159746
+          },
+          {
+            "motif_id": "MA1110.3",
+            "tf_name": "Nr1H4",
+            "raw_score": 11.70754470052672,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0032066025346159746
+          },
+          {
+            "motif_id": "MA1535.2",
+            "tf_name": "NR2C1",
+            "raw_score": 10.606215849821528,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0032066025346159746
+          },
+          {
+            "motif_id": "MA1536.2",
+            "tf_name": "NR2C2",
+            "raw_score": 9.669957662368569,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0032066025346159746
+          }
+        ]
+      }
+    },
+    "raw_response": "### Reasoning\nThe SeqCls flagged this sequence for corroboration due to low confidence or dual signal. AnnLookup identified the sequence as an enhancer associated with the ALDH7A1 gene. MotifScan found significant hits for several NR-related motifs.\n\n### Answer\n- Classification: enhancer\n- Confidence: 0.886\n- Gene: ALDH7A1\n- Function: The protein encoded by this gene is a member of subfamily 7 in the aldehyde dehydrogenase gene family. These enzymes are thought to play a major role in the detoxification of aldehydes generated by alcohol metabolism and lipid peroxidation.\n- Motif: Unknown",
+    "parsed": {
+      "classification": "enhancer",
+      "confidence": "0.886",
+      "gene": "ALDH7A1",
+      "function": "The protein encoded by this gene is a member of subfamily 7 in the aldehyde dehydrogenase gene family. These enzymes are thought to play a major role in the detoxification of aldehydes generated by alcohol metabolism and lipid peroxidation.",
+      "motif": "Unknown"
+    }
+  },
+  {
+    "id": "item_01836",
+    "type": "C-2",
+    "question": "1. Classify this sequence: promoter, enhancer, or neither?\n2. Which TF binding motif is present? Options: TBX4, ZNF471, ZNF766, FEZF2",
+    "sequence": "TGCGATGTGACCTCGACCCAGCCTGGCCCGGGGTCGGGGATCAGGCTCGGGCCCGTGCGCTCTTTAAGGGAGAGGCGTGGGTTGCGTGGAGGGTCGCGCCCGCTAACCCGGGGGCGTGACCTCGTGCCTCTTGGTGACGTAACATGGGGCGGGCTCACTACTGGGGCTGAGATTTGGGGTCCGGTTGTGGAAAGAGAGGCGGGGCTTCCGCCTGTCCATTGACAAGTAGGTAAGTGGAAGATAACTGTGTG",
+    "routing": {
+      "capabilities_used": [
+        "SeqCls",
+        "MotifScan",
+        "AnnLookup"
+      ],
+      "escalations_used": 1
+    },
+    "raw_evidence": {
+      "seqcls": {
+        "label": "dual",
+        "confidence": 0.9417874217033386,
+        "escalate": true
+      },
+      "annlookup": {
+        "abstained": false,
+        "gene": "ILVBL",
+        "type": "promoter",
+        "similarity": 1.0000001192092896
+      },
+      "motifscan": {
+        "hits": [
+          {
+            "motif_id": "MA2341.1",
+            "tf_name": "FEZF2",
+            "raw_score": 14.37559816567152,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0019239615207695849
+          },
+          {
+            "motif_id": "MA0006.2",
+            "tf_name": "Ahr::Arnt",
+            "raw_score": 9.64068790799753,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0019239615207695849
+          },
+          {
+            "motif_id": "MA0014.4",
+            "tf_name": "PAX5",
+            "raw_score": 14.490263333118008,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0019239615207695849
+          },
+          {
+            "motif_id": "MA0498.3",
+            "tf_name": "MEIS1",
+            "raw_score": 9.369410678167181,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0019239615207695849
+          },
+          {
+            "motif_id": "MA0624.3",
+            "tf_name": "Nfatc1",
+            "raw_score": 11.74272261139361,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0019239615207695849
+          }
+        ]
+      }
+    },
+    "raw_response": "### Reasoning\nThe SeqCls flagged this sequence for corroboration due to low confidence or dual signal, and the AnnLookup confirmed it as a promoter. MotifScan found significant hits for FEZF2, Ahr::Arnt, PAX5, MEIS1, and Nfatc1.\n\n### Answer\n- Classification: dual\n- Confidence: 0.942\n- Gene: ILVBL\n- Function: The protein encoded by this gene shares similarity with several thiamine pyrophosphate-binding proteins identified in bacteria, yeast, and plants. The highest degree of similarity is found with bacterial acetolactate synthases (AHAS), which are enzymes that catalyze the first step in branched-chain amino acid biosynthesis. [provided by RefSeq, Jul 2008]\n- Motif: FEZF2",
+    "parsed": {
+      "classification": "dual",
+      "confidence": "0.942",
+      "gene": "ILVBL",
+      "function": "The protein encoded by this gene shares similarity with several thiamine pyrophosphate-binding proteins identified in bacteria, yeast, and plants. The highest degree of similarity is found with bacterial acetolactate synthases (AHAS), which are enzymes that catalyze the first step in branched-chain amino acid biosynthesis. [provided by RefSeq, Jul 2008]",
+      "motif": "FEZF2"
+    }
+  },
+  {
+    "id": "item_01878",
+    "type": "C-2",
+    "question": "1. Classify this sequence: promoter, enhancer, or neither?\n2. Which TF binding motif is present? Options: MGA::EVX1, ZNF721, mix-a, ALX3",
+    "sequence": "CTGAGACACTGAAACATCAGTTGTATTAGTAATTGATACTGTATAATTGAACATGAAGATAGCCGTCTATTTTTAACCTCCAAGCTCAGAGTTTATTTGGTGATTATTGAGCTCCTAATAATTAATTTTTTTCCTTCTTACTGCATAAATAATTC",
+    "routing": {
+      "capabilities_used": [
+        "SeqCls",
+        "MotifScan",
+        "AnnLookup"
+      ],
+      "escalations_used": 1
+    },
+    "raw_evidence": {
+      "seqcls": {
+        "label": "nei",
+        "confidence": 0.6492572724819183,
+        "escalate": true
+      },
+      "annlookup": {
+        "abstained": false,
+        "gene": "CASC10",
+        "type": "enhancer",
+        "similarity": 0.9999997019767761
+      },
+      "motifscan": {
+        "hits": [
+          {
+            "motif_id": "MA0634.2",
+            "tf_name": "ALX3",
+            "raw_score": 9.99138286975079,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0005497032916484528
+          },
+          {
+            "motif_id": "MA1481.2",
+            "tf_name": "DRGX",
+            "raw_score": 10.62797819117046,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0005497032916484528
+          },
+          {
+            "motif_id": "MA1495.2",
+            "tf_name": "HOXA1",
+            "raw_score": 10.34406447646088,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0005497032916484528
+          },
+          {
+            "motif_id": "MA0612.3",
+            "tf_name": "EMX1",
+            "raw_score": 11.296046318686313,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0005497032916484528
+          },
+          {
+            "motif_id": "MA0886.2",
+            "tf_name": "EMX2",
+            "raw_score": 11.23948154555352,
+            "p_value": 1.999960000799984e-05,
+            "q_value": 0.0005497032916484528
+          }
+        ]
+      }
+    },
+    "raw_response": "### Reasoning\nThe SeqCls flagged this sequence for corroboration due to low confidence or dual signal. AnnLookup identified the sequence as an enhancer for the gene CASC10. MotifScan found significant hits for ALX3, DRGX, HOXA1, EMX1, and EMX2.\n\n### Answer\n- Classification: enhancer\n- Confidence: 0.649\n- Gene: CASC10\n- Function: enhancer\n- Motif: ALX3",
+    "parsed": {
+      "classification": "enhancer",
+      "confidence": "0.649",
+      "gene": "CASC10",
+      "function": "enhancer",
+      "motif": "ALX3"
+    }
+  }
+]
