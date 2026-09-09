@@ -8,7 +8,7 @@ from cisrag.utils.logging import get_logger
 
 log = get_logger("b2_llama")
 
-MODEL_NAME = "llama3.2:3b"
+MODEL_NAME = "llama3.1:8b"
 CHECKPOINT_EVERY = 50
 
 
