@@ -25,7 +25,7 @@
       },
       "motifscan": null
     },
-    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to low confidence or a dual signal. AnnLookup found no annotated match.\n\n### Answer\n- Classification: dual\n- Confidence: 0.851\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
+    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence as dual with a confidence of 0.851, and AnnLookup found no annotated match.\n\n### Answer\n- Classification: dual\n- Confidence: 0.851\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
     "parsed": {
       "classification": "dual",
       "confidence": "0.851",
@@ -332,7 +332,7 @@
       },
       "motifscan": null
     },
-    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to low confidence or dual signal. AnnLookup found no annotated match.\n\n### Answer\n- Classification: dual\n- Confidence: 0.978\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
+    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to dual signal and low confidence, but AnnLookup found no annotated match.\n\n### Answer\n- Classification: dual\n- Confidence: 0.978\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
     "parsed": {
       "classification": "dual",
       "confidence": "0.978",
@@ -367,7 +367,7 @@
       },
       "motifscan": null
     },
-    "raw_response": "### Reasoning\nThe SeqCls output indicates a dual classification with high confidence, corroborated by AnnLookup which confirms the sequence as a promoter for the FAM173A gene.\n\n### Answer\n- Classification: dual\n- Confidence: 0.982\n- Gene: FAM173A\n- Function: Enables protein-lysine N-methyltransferase activity. Involved in peptidyl-lysine trimethylation. Located in mitochondrion.\n- Motif: Unknown",
+    "raw_response": "### Reasoning\nThe SeqCls flagged this sequence for corroboration due to low confidence or dual signal, and the Classification is dual. AnnLookup confirmed the gene and its function.\n\n### Answer\n- Classification: dual\n- Confidence: 0.982\n- Gene: FAM173A\n- Function: Enables protein-lysine N-methyltransferase activity. Involved in peptidyl-lysine trimethylation. Located in mitochondrion.\n- Motif: Unknown",
     "parsed": {
       "classification": "dual",
       "confidence": "0.982",
@@ -437,7 +437,7 @@
       },
       "motifscan": null
     },
-    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to low confidence or dual signal, and AnnLookup confirmed it as a promoter for the CELF3 gene.\n\n### Answer\n- Classification: dual\n- Confidence: 0.862\n- Gene: CELF3\n- Function: Members of the CELF/BRUNOL protein family regulate pre-mRNA alternative splicing and may also be involved in mRNA editing, and translation.\n- Motif: Unknown",
+    "raw_response": "### Reasoning\nThe SeqCls flagged this sequence for corroboration due to low confidence or dual signal, and AnnLookup confirmed it as a promoter for the CELF3 gene.\n\n### Answer\n- Classification: dual\n- Confidence: 0.862\n- Gene: CELF3\n- Function: Members of the CELF/BRUNOL protein family regulate pre-mRNA alternative splicing and may also be involved in mRNA editing, and translation.\n- Motif: Unknown",
     "parsed": {
       "classification": "dual",
       "confidence": "0.862",
@@ -532,7 +532,7 @@
         ]
       }
     },
-    "raw_response": "### Reasoning\nThe SeqCls flagged this sequence for corroboration due to low confidence or dual signal, and the classification is dual. AnnLookup identified the sequence as an enhancer and provided a gene match. MotifScan found significant hits for Foxn1, ZNF800, and ZEB2.\n\n### Answer\n- Classification: dual\n- Confidence: 0.963\n- Gene: DRD4\n- Function: This gene encodes the D4 subtype of the dopamine receptor. The D4 subtype is a G-protein coupled receptor which inhibits adenylyl cyclase. It is a target for drugs which treat schizophrenia and Parkinson disease. Mutations in this gene have been associated with various behavioral phenotypes, including autonomic nervous system dysfunction, attention deficit/hyperactivity disorder, and the personali\n- Motif: Foxn1",
+    "raw_response": "### Reasoning\nThe SeqCls flagged this sequence for corroboration due to low confidence or dual signal, and the classification is dual. AnnLookup identified the sequence as an enhancer associated with the DRD4 gene. MotifScan found significant hits for Foxn1, ZNF800, and ZEB2.\n\n### Answer\n- Classification: dual\n- Confidence: 0.963\n- Gene: DRD4\n- Function: This gene encodes the D4 subtype of the dopamine receptor. The D4 subtype is a G-protein coupled receptor which inhibits adenylyl cyclase. It is a target for drugs which treat schizophrenia and Parkinson disease. Mutations in this gene have been associated with various behavioral phenotypes, including autonomic nervous system dysfunction, attention deficit/hyperactivity disorder, and the personali\n- Motif: Foxn1",
     "parsed": {
       "classification": "dual",
       "confidence": "0.963",
@@ -606,7 +606,7 @@
         ]
       }
     },
-    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration with low confidence, and the AnnLookup confirmed it as a promoter. MotifScan found significant hits for Arnt, among others.\n\n### Answer\n- Classification: promoter\n- Confidence: 0.949\n- Gene: UBAP2L\n- Function: Enables RNA binding activity. Involved in binding activity of sperm to zona pellucida; positive regulation of stress granule assembly; and stress granule assembly. Acts upstream of or within hematopoietic stem cell homeostasis. Part of PcG protein complex. [provided by Alliance of Genome Resources, Jul 2025]\n- Motif: Arnt",
+    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to low confidence or dual signal, and the AnnLookup confirmed it as a promoter. MotifScan found significant hits for several motifs, including Arnt.\n\n### Answer\n- Classification: promoter\n- Confidence: 0.949\n- Gene: UBAP2L\n- Function: Enables RNA binding activity. Involved in binding activity of sperm to zona pellucida; positive regulation of stress granule assembly; and stress granule assembly. Acts upstream of or within hematopoietic stem cell homeostasis. Part of PcG protein complex. [provided by Alliance of Genome Resources, Jul 2025]\n- Motif: Arnt",
     "parsed": {
       "classification": "promoter",
       "confidence": "0.949",
@@ -680,12 +680,12 @@
         ]
       }
     },
-    "raw_response": "### Reasoning\nThe SeqCls flagged this sequence for corroboration due to low confidence or dual signal. AnnLookup identified the sequence as an enhancer associated with the ALDH7A1 gene. MotifScan found significant hits for several NR-related motifs.\n\n### Answer\n- Classification: enhancer\n- Confidence: 0.886\n- Gene: ALDH7A1\n- Function: The protein encoded by this gene is a member of subfamily 7 in the aldehyde dehydrogenase gene family. These enzymes are thought to play a major role in the detoxification of aldehydes generated by alcohol metabolism and lipid peroxidation.\n- Motif: Unknown",
+    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to low confidence or dual signal, and AnnLookup confirmed it as an enhancer. MotifScan found significant hits for several NR-related motifs.\n\n### Answer\n- Classification: enhancer\n- Confidence: 0.886\n- Gene: ALDH7A1\n- Function: The protein encoded by this gene is a member of subfamily 7 in the aldehyde dehydrogenase gene family. These enzymes are thought to play a major role in the detoxification of aldehydes generated by alcohol metabolism and lipid peroxidation. This particular member has homology to a previously described protein from the green garden pea, the 26g pea turgor protein. It is also involved in lysine catabolism.\n- Motif: Unknown",
     "parsed": {
       "classification": "enhancer",
       "confidence": "0.886",
       "gene": "ALDH7A1",
-      "function": "The protein encoded by this gene is a member of subfamily 7 in the aldehyde dehydrogenase gene family. These enzymes are thought to play a major role in the detoxification of aldehydes generated by alcohol metabolism and lipid peroxidation.",
+      "function": "The protein encoded by this gene is a member of subfamily 7 in the aldehyde dehydrogenase gene family. These enzymes are thought to play a major role in the detoxification of aldehydes generated by alcohol metabolism and lipid peroxidation. This particular member has homology to a previously described protein from the green garden pea, the 26g pea turgor protein. It is also involved in lysine catabolism.",
       "motif": "Unknown"
     }
   },
@@ -754,7 +754,7 @@
         ]
       }
     },
-    "raw_response": "### Reasoning\nThe SeqCls flagged this sequence for corroboration due to low confidence or dual signal, and the AnnLookup confirmed it as a promoter. MotifScan found significant hits for FEZF2, Ahr::Arnt, PAX5, MEIS1, and Nfatc1.\n\n### Answer\n- Classification: dual\n- Confidence: 0.942\n- Gene: ILVBL\n- Function: The protein encoded by this gene shares similarity with several thiamine pyrophosphate-binding proteins identified in bacteria, yeast, and plants. The highest degree of similarity is found with bacterial acetolactate synthases (AHAS), which are enzymes that catalyze the first step in branched-chain amino acid biosynthesis. [provided by RefSeq, Jul 2008]\n- Motif: FEZF2",
+    "raw_response": "### Reasoning\nThe SeqCls flagged this sequence for corroboration due to low confidence or dual signal. AnnLookup confirmed it as a promoter for the ILVBL gene. MotifScan found significant hits for FEZF2, Ahr::Arnt, PAX5, MEIS1, and Nfatc1.\n\n### Answer\n- Classification: dual\n- Confidence: 0.942\n- Gene: ILVBL\n- Function: The protein encoded by this gene shares similarity with several thiamine pyrophosphate-binding proteins identified in bacteria, yeast, and plants. The highest degree of similarity is found with bacterial acetolactate synthases (AHAS), which are enzymes that catalyze the first step in branched-chain amino acid biosynthesis. [provided by RefSeq, Jul 2008]\n- Motif: FEZF2",
     "parsed": {
       "classification": "dual",
       "confidence": "0.942",
@@ -828,7 +828,7 @@
         ]
       }
     },
-    "raw_response": "### Reasoning\nThe SeqCls flagged this sequence for corroboration due to low confidence or dual signal. AnnLookup identified the sequence as an enhancer for the gene CASC10. MotifScan found significant hits for ALX3, DRGX, HOXA1, EMX1, and EMX2.\n\n### Answer\n- Classification: enhancer\n- Confidence: 0.649\n- Gene: CASC10\n- Function: enhancer\n- Motif: ALX3",
+    "raw_response": "### Reasoning\nThe SeqCls flagged this sequence for corroboration due to low confidence or dual signal. AnnLookup identified the sequence as an enhancer associated with the gene CASC10. MotifScan found significant hits for ALX3, DRGX, HOXA1, EMX1, and EMX2.\n\n### Answer\n- Classification: enhancer\n- Confidence: 0.649\n- Gene: CASC10\n- Function: enhancer\n- Motif: ALX3",
     "parsed": {
       "classification": "enhancer",
       "confidence": "0.649",
