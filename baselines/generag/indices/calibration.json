@@ -1,0 +1,11 @@
+{
+  "tau": 0.79,
+  "val_gene_acc": 0.6704545454545454,
+  "val_abst_acc": 0.6176470588235294,
+  "val_n_known": 88,
+  "val_n_heldout": 34,
+  "embed_model": "nomic-embed-text",
+  "mmr_k": 4,
+  "mmr_fetch_k": 20,
+  "mmr_lambda": 0.5
+}

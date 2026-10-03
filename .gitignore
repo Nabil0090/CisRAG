@@ -4,6 +4,10 @@ __pycache__/
 *.py[cod]
 .env
 
+
+*.csv
+*.index
+
 data/raw/
 data/processed/
 data/vectorstore/
