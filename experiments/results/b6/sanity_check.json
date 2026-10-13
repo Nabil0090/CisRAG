@@ -25,7 +25,7 @@
       },
       "motifscan": null
     },
-    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence as dual with a confidence of 0.851, and AnnLookup found no annotated match.\n\n### Answer\n- Classification: dual\n- Confidence: 0.851\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
+    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to a dual signal with low confidence. AnnLookup found no annotated match.\n\n### Answer\n- Classification: dual\n- Confidence: 0.851\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
     "parsed": {
       "classification": "dual",
       "confidence": "0.851",
@@ -70,25 +70,31 @@
     "sequence": "ACCTTCACAGAGGGAACCCCCGGTGGCCCGGCTCCCCACTCCTAACCTTTTGCCGACCCCTGCAGTCTCCTGGAACAGCCCCATCCCCGGGAGCCCCCTCTGGCTCCCAGACTAAGAAACTGTTCTTGGGCTACGTTATCTTCTCCCCTAACTCTCCACCCAGCCCCCTCATTCTCTCCAGATGTGGAGACCTCCACACCCTCTCCAGAGCCCCTAAAGCTCCTCTCCACTGCTCAGCCAGACACTAGGTG",
     "routing": {
       "capabilities_used": [
-        "SeqCls"
+        "SeqCls",
+        "AnnLookup"
       ],
-      "escalations_used": 0
+      "escalations_used": 1
     },
     "raw_evidence": {
       "seqcls": {
         "label": "enh",
         "confidence": 0.8704614043235779,
-        "escalate": false
+        "escalate": true
       },
-      "annlookup": null,
+      "annlookup": {
+        "abstained": true,
+        "gene": null,
+        "type": null,
+        "similarity": 0.8119691014289856
+      },
       "motifscan": null
     },
-    "raw_response": "### Reasoning\nThe SeqCls component classified the sequence as an enhancer with a confidence of 0.870.\n\n### Answer\n- Classification: enhancer\n- Confidence: 0.870\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
+    "raw_response": "### Reasoning\nThe SeqCls component classified the sequence as an enhancer with a confidence of 0.870. AnnLookup found no annotated match.\n\n### Answer\n- Classification: enhancer\n- Confidence: 0.870\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
     "parsed": {
       "classification": "enhancer",
       "confidence": "0.870",
-      "gene": null,
-      "function": null,
+      "gene": "Unknown \u2014 no annotated match found",
+      "function": "Unknown \u2014 no annotated match found",
       "motif": null
     }
   },
@@ -99,25 +105,31 @@
     "sequence": "TTCTGCTAGTTAGCTCCCGTGGTTTTATAGCAGCCCAGGCGAAGGAAGGAGACCCCCCCCAGCTCCTGGCTTCTGTTCAGGGAAAGGGGGCCAGAGCCCCTCCTGATCTGTCCACACACCTGCTCTGTGCCTTGGCTGAGGCCCCTGCAGCTCTACAAGGCAGGCATTCTGCTGGATAGGCCAAGCAGGGTCACTCTGACACCCAGGTTTCCACCCCAAGGCATGGCACAATGCTGGCCTCCTGTGGGTGG",
     "routing": {
       "capabilities_used": [
-        "SeqCls"
+        "SeqCls",
+        "AnnLookup"
       ],
-      "escalations_used": 0
+      "escalations_used": 1
     },
     "raw_evidence": {
       "seqcls": {
         "label": "enh",
         "confidence": 0.8921533823013306,
-        "escalate": false
+        "escalate": true
       },
-      "annlookup": null,
+      "annlookup": {
+        "abstained": true,
+        "gene": null,
+        "type": null,
+        "similarity": 0.7918379902839661
+      },
       "motifscan": null
     },
-    "raw_response": "### Reasoning\nSeqCls classified the sequence as enhancer with a confidence of 0.892.\n\n### Answer\n- Classification: enhancer\n- Confidence: 0.892\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
+    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to low confidence or dual signal, and AnnLookup found no annotated match.\n\n### Answer\n- Classification: enhancer\n- Confidence: 0.892\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
     "parsed": {
       "classification": "enhancer",
       "confidence": "0.892",
-      "gene": null,
-      "function": null,
+      "gene": "Unknown \u2014 no annotated match found",
+      "function": "Unknown \u2014 no annotated match found",
       "motif": null
     }
   },
@@ -237,12 +249,12 @@
       },
       "motifscan": null
     },
-    "raw_response": "### Reasoning\nThe gene SIX4 was queried and found to be a promoter. No other components were evaluated.\n\n### Answer\n- Classification: promoter\n- Confidence: 1.000\n- Gene: SIX4\n- Function: This gene encodes a member of the homeobox family, subfamily SIX. The drosophila homolog is a nuclear homeoprotein required for eye development. Studies in mouse show that this gene product functions as a transcription factor, and may have a role in the differentiation or maturation of neuronal cells. [provided by RefSeq, May 2010]\n- Motif: Unknown",
+    "raw_response": "### Reasoning\nThe gene SIX4 was queried and found to be a promoter. No sequence was provided for SeqCls or MotifScan evaluation.\n\n### Answer\n- Classification: promoter\n- Confidence: 1.000\n- Gene: SIX4\n- Function: This gene encodes a member of the homeobox family, subfamily SIX. The drosophila homolog is a nuclear homeoprotein required for eye development. Studies in mouse show that this gene product functions as a transcription factor, and may have a role in the differentiation or maturation of neuronal cells.\n- Motif: Unknown",
     "parsed": {
       "classification": null,
       "confidence": null,
       "gene": "SIX4",
-      "function": "This gene encodes a member of the homeobox family, subfamily SIX. The drosophila homolog is a nuclear homeoprotein required for eye development. Studies in mouse show that this gene product functions as a transcription factor, and may have a role in the differentiation or maturation of neuronal cells. [provided by RefSeq, May 2010]",
+      "function": "This gene encodes a member of the homeobox family, subfamily SIX. The drosophila homolog is a nuclear homeoprotein required for eye development. Studies in mouse show that this gene product functions as a transcription factor, and may have a role in the differentiation or maturation of neuronal cells.",
       "motif": null
     }
   },
@@ -332,7 +344,7 @@
       },
       "motifscan": null
     },
-    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to dual signal and low confidence, but AnnLookup found no annotated match.\n\n### Answer\n- Classification: dual\n- Confidence: 0.978\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
+    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to low confidence or dual signal. AnnLookup found no annotated match.\n\n### Answer\n- Classification: dual\n- Confidence: 0.978\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
     "parsed": {
       "classification": "dual",
       "confidence": "0.978",
@@ -367,9 +379,9 @@
       },
       "motifscan": null
     },
-    "raw_response": "### Reasoning\nThe SeqCls flagged this sequence for corroboration due to low confidence or dual signal, and the Classification is dual. AnnLookup confirmed the gene and its function.\n\n### Answer\n- Classification: dual\n- Confidence: 0.982\n- Gene: FAM173A\n- Function: Enables protein-lysine N-methyltransferase activity. Involved in peptidyl-lysine trimethylation. Located in mitochondrion.\n- Motif: Unknown",
+    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to low confidence or dual signal, and AnnLookup confirmed it as a promoter for the gene FAM173A.\n\n### Answer\n- Classification: promoter\n- Confidence: 0.982\n- Gene: FAM173A\n- Function: Enables protein-lysine N-methyltransferase activity. Involved in peptidyl-lysine trimethylation. Located in mitochondrion.\n- Motif: Unknown",
     "parsed": {
-      "classification": "dual",
+      "classification": "promoter",
       "confidence": "0.982",
       "gene": "FAM173A",
       "function": "Enables protein-lysine N-methyltransferase activity. Involved in peptidyl-lysine trimethylation. Located in mitochondrion.",
@@ -402,7 +414,7 @@
       },
       "motifscan": null
     },
-    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence as dual with a confidence of 0.720, and AnnLookup found no annotated match.\n\n### Answer\n- Classification: dual\n- Confidence: 0.720\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
+    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to low confidence or dual signal, and AnnLookup found no annotated match.\n\n### Answer\n- Classification: dual\n- Confidence: 0.720\n- Gene: Unknown \u2014 no annotated match found\n- Function: Unknown \u2014 no annotated match found\n- Motif: Unknown",
     "parsed": {
       "classification": "dual",
       "confidence": "0.720",
@@ -437,7 +449,7 @@
       },
       "motifscan": null
     },
-    "raw_response": "### Reasoning\nThe SeqCls flagged this sequence for corroboration due to low confidence or dual signal, and AnnLookup confirmed it as a promoter for the CELF3 gene.\n\n### Answer\n- Classification: dual\n- Confidence: 0.862\n- Gene: CELF3\n- Function: Members of the CELF/BRUNOL protein family regulate pre-mRNA alternative splicing and may also be involved in mRNA editing, and translation.\n- Motif: Unknown",
+    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to low confidence or dual signal, and AnnLookup confirmed the sequence as a promoter for the CELF3 gene.\n\n### Answer\n- Classification: dual\n- Confidence: 0.862\n- Gene: CELF3\n- Function: Members of the CELF/BRUNOL protein family regulate pre-mRNA alternative splicing and may also be involved in mRNA editing, and translation.\n- Motif: Unknown",
     "parsed": {
       "classification": "dual",
       "confidence": "0.862",
@@ -606,7 +618,7 @@
         ]
       }
     },
-    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to low confidence or dual signal, and the AnnLookup confirmed it as a promoter. MotifScan found significant hits for several motifs, including Arnt.\n\n### Answer\n- Classification: promoter\n- Confidence: 0.949\n- Gene: UBAP2L\n- Function: Enables RNA binding activity. Involved in binding activity of sperm to zona pellucida; positive regulation of stress granule assembly; and stress granule assembly. Acts upstream of or within hematopoietic stem cell homeostasis. Part of PcG protein complex. [provided by Alliance of Genome Resources, Jul 2025]\n- Motif: Arnt",
+    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration with low confidence, and AnnLookup confirmed it as a promoter. MotifScan found significant hits for several motifs, including Arnt.\n\n### Answer\n- Classification: promoter\n- Confidence: 0.949\n- Gene: UBAP2L\n- Function: Enables RNA binding activity. Involved in binding activity of sperm to zona pellucida; positive regulation of stress granule assembly; and stress granule assembly. Acts upstream of or within hematopoietic stem cell homeostasis. Part of PcG protein complex. [provided by Alliance of Genome Resources, Jul 2025]\n- Motif: Arnt",
     "parsed": {
       "classification": "promoter",
       "confidence": "0.949",
@@ -680,12 +692,12 @@
         ]
       }
     },
-    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to low confidence or dual signal, and AnnLookup confirmed it as an enhancer. MotifScan found significant hits for several NR-related motifs.\n\n### Answer\n- Classification: enhancer\n- Confidence: 0.886\n- Gene: ALDH7A1\n- Function: The protein encoded by this gene is a member of subfamily 7 in the aldehyde dehydrogenase gene family. These enzymes are thought to play a major role in the detoxification of aldehydes generated by alcohol metabolism and lipid peroxidation. This particular member has homology to a previously described protein from the green garden pea, the 26g pea turgor protein. It is also involved in lysine catabolism.\n- Motif: Unknown",
+    "raw_response": "### Reasoning\nThe SeqCls flagged the sequence for corroboration due to low confidence or dual signal. AnnLookup identified the sequence as an enhancer for the ALDH7A1 gene. MotifScan found significant hits for several NR-related motifs.\n\n### Answer\n- Classification: enhancer\n- Confidence: 0.886\n- Gene: ALDH7A1\n- Function: The protein encoded by this gene is a member of subfamily 7 in the aldehyde dehydrogenase gene family. These enzymes are thought to play a major role in the detoxification of aldehydes generated by alcohol metabolism and lipid peroxidation.\n- Motif: Unknown",
     "parsed": {
       "classification": "enhancer",
       "confidence": "0.886",
       "gene": "ALDH7A1",
-      "function": "The protein encoded by this gene is a member of subfamily 7 in the aldehyde dehydrogenase gene family. These enzymes are thought to play a major role in the detoxification of aldehydes generated by alcohol metabolism and lipid peroxidation. This particular member has homology to a previously described protein from the green garden pea, the 26g pea turgor protein. It is also involved in lysine catabolism.",
+      "function": "The protein encoded by this gene is a member of subfamily 7 in the aldehyde dehydrogenase gene family. These enzymes are thought to play a major role in the detoxification of aldehydes generated by alcohol metabolism and lipid peroxidation.",
       "motif": "Unknown"
     }
   },
@@ -828,7 +840,7 @@
         ]
       }
     },
-    "raw_response": "### Reasoning\nThe SeqCls flagged this sequence for corroboration due to low confidence or dual signal. AnnLookup identified the sequence as an enhancer associated with the gene CASC10. MotifScan found significant hits for ALX3, DRGX, HOXA1, EMX1, and EMX2.\n\n### Answer\n- Classification: enhancer\n- Confidence: 0.649\n- Gene: CASC10\n- Function: enhancer\n- Motif: ALX3",
+    "raw_response": "### Reasoning\nThe SeqCls flagged this sequence for corroboration due to low confidence or dual signal. AnnLookup identified the sequence as an enhancer. MotifScan found significant hits for ALX3, DRGX, HOXA1, EMX1, and EMX2.\n\n### Answer\n- Classification: enhancer\n- Confidence: 0.649\n- Gene: CASC10\n- Function: enhancer\n- Motif: ALX3",
     "parsed": {
       "classification": "enhancer",
       "confidence": "0.649",
