@@ -25,5 +25,5 @@ for _, row in sample.iterrows():
         print("  no significant motifs found")
     else:
         for h in hits:
-            print(f"  {h['tf_name']:<12} motif={h['motif_id']:<12} q={h['q_value']:.2e}")
+            print(f"  {h['tf_name']:<12} motif={h['motif_id']:<12} p={h['p_value']:.2e}")
     print()

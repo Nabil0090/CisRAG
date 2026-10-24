@@ -93,7 +93,7 @@ def format_motifscan_evidence(result):
 
     lines = ["MOTIF SCAN: significant hits found"]
     for h in hits:
-        lines.append(f"  {h['tf_name']} (motif {h['motif_id']}, q={h['q_value']:.2e})")
+        lines.append(f"  {h['tf_name']} (motif {h['motif_id']}, p={h['p_value']:.2e})")
     return "\n".join(lines)
 
 
