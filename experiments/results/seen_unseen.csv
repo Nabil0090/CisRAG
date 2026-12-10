@@ -1,0 +1,62 @@
+model,system,type,group,n,cls_paper,cls_strict,gene_acc,abstention
+qwen,SeqCls-Only,A,seen,66,100.0,4.5,,
+qwen,SeqCls-Only,A,unseen,400,92.8,43.5,,
+qwen,SeqCls-Only,C-1,seen,210,94.3,9.0,,
+qwen,SeqCls-Only,C-1,unseen,100,92.0,17.0,,
+qwen,SeqCls-Only,C-2,seen,326,92.6,12.6,,
+qwen,SeqCls-Only,B,seen,402,,,,
+qwen,SeqCls-Only,B,unseen,176,,,,
+qwen,Retrieve-All,A,seen,66,100.0,84.8,,
+qwen,Retrieve-All,A,unseen,400,93.0,46.8,,
+qwen,Retrieve-All,C-1,seen,210,99.5,70.0,99.5,
+qwen,Retrieve-All,C-1,unseen,100,95.0,17.0,,100.0
+qwen,Retrieve-All,C-2,seen,326,98.8,72.7,,
+qwen,Retrieve-All,B,seen,402,,,99.3,
+qwen,Retrieve-All,B,unseen,176,,,,100.0
+qwen,LLM-Router,A,seen,66,100.0,4.5,,
+qwen,LLM-Router,A,unseen,400,91.5,51.0,,
+qwen,LLM-Router,C-1,seen,210,98.6,36.7,99.5,
+qwen,LLM-Router,C-1,unseen,100,91.0,17.0,,100.0
+qwen,LLM-Router,C-2,seen,326,96.0,9.5,,
+qwen,LLM-Router,B,seen,402,,,99.3,
+qwen,LLM-Router,B,unseen,176,,,,100.0
+qwen,CisRAG,A,seen,66,100.0,87.9,,
+qwen,CisRAG,A,unseen,400,90.8,53.2,,
+qwen,CisRAG,C-1,seen,210,99.5,42.4,99.5,
+qwen,CisRAG,C-1,unseen,100,91.0,17.0,,100.0
+qwen,CisRAG,C-2,seen,326,96.9,72.1,,
+qwen,CisRAG,B,seen,402,,,99.3,
+qwen,CisRAG,B,unseen,176,,,,100.0
+-,Classifier alone (raw),A,seen,66,100.0,4.5,,
+-,Classifier alone (raw),A,unseen,400,90.8,53.2,,
+-,Classifier alone (raw),C-1,seen,210,93.8,10.5,,
+-,Classifier alone (raw),C-1,unseen,100,91.0,17.0,,
+-,Classifier alone (raw),C-2,seen,326,92.6,12.9,,
+llama,SeqCls-Only,A,seen,66,100.0,4.5,,
+llama,SeqCls-Only,A,unseen,400,90.8,53.2,,
+llama,SeqCls-Only,C-1,seen,210,93.8,10.5,,
+llama,SeqCls-Only,C-1,unseen,100,91.0,17.0,,
+llama,SeqCls-Only,C-2,seen,326,92.6,12.9,,
+llama,SeqCls-Only,B,seen,402,,,,
+llama,SeqCls-Only,B,unseen,176,,,,
+llama,Retrieve-All,A,seen,66,100.0,10.6,,
+llama,Retrieve-All,A,unseen,400,90.8,53.2,,
+llama,Retrieve-All,C-1,seen,210,95.2,15.7,99.5,
+llama,Retrieve-All,C-1,unseen,100,91.0,17.0,,100.0
+llama,Retrieve-All,C-2,seen,326,92.9,23.6,,
+llama,Retrieve-All,B,seen,402,,,99.3,
+llama,Retrieve-All,B,unseen,176,,,,100.0
+llama,LLM-Router,A,seen,66,100.0,4.5,,
+llama,LLM-Router,A,unseen,400,90.8,53.2,,
+llama,LLM-Router,C-1,seen,210,94.3,14.3,99.5,
+llama,LLM-Router,C-1,unseen,100,91.0,17.0,,100.0
+llama,LLM-Router,C-2,seen,326,92.3,14.4,,
+llama,LLM-Router,B,seen,402,,,99.3,
+llama,LLM-Router,B,unseen,176,,,,98.3
+llama,CisRAG,A,seen,66,98.5,6.1,,
+llama,CisRAG,A,unseen,400,90.8,53.2,,
+llama,CisRAG,C-1,seen,210,95.2,15.2,99.5,
+llama,CisRAG,C-1,unseen,100,91.0,17.0,,100.0
+llama,CisRAG,C-2,seen,326,93.3,22.1,,
+llama,CisRAG,B,seen,402,,,99.3,
+llama,CisRAG,B,unseen,176,,,,98.9
