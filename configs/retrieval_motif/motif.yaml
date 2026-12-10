@@ -1,6 +1,4 @@
 jaspar_path: data/raw/jaspar/JASPAR2026_CORE_vertebrates_non-redundant_pfms_jaspar.txt
 min_info_content: 1.0
-q_threshold: 0.05
+site_threshold: 1.0e-4
 max_hits: 5
-bg_samples: 50000
-bg_cache_dir: data/vectorstore/motif_backgrounds

@@ -1,4 +1,7 @@
-# placeholders — calibrated in Stage 7, do not hand-tune
-T1: 0.85   # Omni-DNA confidence floor
-T2: 0.70   # KB similarity floor
+# Not read by the code. The thresholds actually used are set in:
+#   T1: configs/model/omni_dna.yaml -> t1
+#   T2: configs/retrieval/kb.yaml   -> t2_sequence
+# Both were calibrated on data/eval/val.csv with scripts/calibrate_thresholds.py.
+T1: 0.92   # escalate when classifier confidence is below this, or the label is dual
+T2: 0.93   # report a knowledge-base sequence match only at or above this similarity
 escalation_budget: 1

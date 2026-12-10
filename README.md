@@ -8,9 +8,9 @@ CisRAG answers natural-language questions about a DNA sequence or a gene, such a
 |---|---|---|
 | **SeqCls** | Classifies a sequence as promoter / enhancer / neither / dual | Two fine-tuned binary heads on [Omni-DNA-116M](https://huggingface.co/zehui127/Omni-DNA-116M) |
 | **AnnLookup** | Retrieves the regulatory annotation (gene, type, function) | Knowledge base of EPDnew promoters + ENCODE SCREEN enhancers, FAISS 4-mer index and exact gene-symbol lookup |
-| **MotifScan** | Finds significant transcription-factor binding motifs | PWM scanner over JASPAR CORE vertebrates with an empirical null and Benjamini–Hochberg FDR control |
+| **MotifScan** | Finds transcription-factor binding motifs | FIMO-style scanning with [memelite](https://github.com/jmschrei/memesuite-lite) over JASPAR 2026 CORE vertebrates (962 matrices), reporting the five best motifs with a site at $p < 10^{-4}$ |
 
-A rule-based router decides which sources a question needs. When the classifier is uncertain (confidence below $T_1 = 0.92$, or both heads fire), it **escalates** to the knowledge base for corroboration. Knowledge-base matches below $T_2$ are reported as an explicit **abstention** rather than a nearest-neighbour guess.
+A rule-based router decides which sources a question needs. When the classifier is uncertain (confidence below $T_1 = 0.92$, or both heads fire), it **escalates** to the knowledge base for corroboration. Knowledge-base matches below $T_2 = 0.93$ are reported as an explicit **abstention** rather than a nearest-neighbour guess.
 
 ```
 question ──► Decompose ──► capability set K
@@ -55,7 +55,7 @@ CisRAG/
 ├── data/
 │   ├── raw/                    downloaded source files (not tracked; see Section 4)
 │   ├── processed/              knowledge_base.csv, eval_genes.csv, gene_info.csv, ...
-│   ├── vectorstore/            FAISS indexes, kb_metadata.csv, motif background cache
+│   ├── vectorstore/            FAISS indexes and kb_metadata.csv
 │   └── eval/                   val.csv (420 items) and test.csv (1,680 items)
 ├── models/omni_dna/            fine-tuned promoter and enhancer heads (created in Section 6)
 ├── src/cisrag/
@@ -94,7 +94,7 @@ The evaluated systems:
 | Python | 3.10 |
 | GPU | NVIDIA GPU recommended for fine-tuning (we used an RTX 4060 laptop GPU, 8 GB). Inference runs on CPU but is slower. |
 | [Ollama](https://ollama.com) | Serves the LLMs and the GeneRAG embedding model locally |
-| Disk | ~10 GB for data, checkpoints, Ollama models and the motif background cache |
+| Disk | ~10 GB for data, checkpoints and Ollama models |
 | Internet | Needed once, to download datasets, fetch enhancer sequences from the UCSC API and gene summaries from NCBI |
 
 ---
@@ -188,7 +188,7 @@ python -m cisrag.data.build_index
 
 Expected sizes: 52,876 knowledge-base entries (20,589 promoters, 32,287 enhancers) over 11,837 indexed genes, with 2,960 genes reserved for evaluation.
 
-**Motif background cache.** The first time the motif scanner loads, it builds an empirical null distribution for each of the 962 retained JASPAR matrices (50,000 uniform random 300 bp sequences per matrix) and caches it in `data/vectorstore/motif_backgrounds/`. This takes a while once; later runs load the cache.
+**Motif scanner.** The motif scanner needs no build step. It loads the JASPAR file, drops matrices with an average information content below 1.0 bit per position (962 of 1,019 remain), and scans each sequence on both strands with `memelite`, a Python implementation of FIMO. For every motif with a site at $p < 10^{-4}$ it keeps the best site, ranks motifs by that $p$-value, and returns the top five.
 
 ---
 
@@ -242,8 +242,9 @@ The source outputs are cached in `experiments/results/calibration_cache.csv`. De
 | Threshold | Meaning | Value | Set in |
 |---|---|---|---|
 | $T_1$ | Escalate when classifier confidence is below this, or the label is *dual* | 0.92 | `configs/model/omni_dna.yaml` → `t1` |
-| $T_2$ | Report a knowledge-base sequence match only at or above this cosine similarity | 0.95 | `configs/retrieval/kb.yaml` → `t2_sequence` |
-| $q^\ast$ | Motif false-discovery-rate level | 0.05 | `configs/retrieval_motif/motif.yaml` → `q_threshold` |
+| $T_2$ | Report a knowledge-base sequence match only at or above this cosine similarity | 0.93 | `configs/retrieval/kb.yaml` → `t2_sequence` |
+
+The motif site cutoff ($p < 10^{-4}$, FIMO's default, set in `configs/retrieval_motif/motif.yaml` → `site_threshold`) is fixed, not calibrated.
 
 ---
 
@@ -284,6 +285,16 @@ python -m baselines.generag.run_qwen
 python -m baselines.generag.run_llama
 ```
 
+### CisRAG without escalation (ablation)
+
+Runs CisRAG on Type A and C-2 with escalation switched off, so the knowledge base is never added after classification:
+
+```bash
+python scripts/run_no_escalation.py --model qwen
+python scripts/run_no_escalation.py --model llama
+#   -> experiments/results/b6_no_escalation/<model>_results.csv
+```
+
 ### Sanity checks (optional)
 
 Run a few items per question type and print the evidence, raw LLM response and parsed answer:
@@ -303,7 +314,13 @@ python -m baselines.adaptive_knn.benchmark      # B7 vs B6 (Qwen), per-type accu
 python -m baselines.adaptive_knn.llama_benchmark  # B7 vs B6 (Llama)
 python -m baselines.generag.benchmark           # B8 vs B6, Type B gene lookup and abstention
 python scripts/compare_baselines.py             # B4 vs B6 head-to-head
+python scripts/compare_escalation.py            # CisRAG with vs without escalation (per-axis and exact-label accuracy)
+python scripts/seen_unseen.py                   # accuracy on sequences with and without a knowledge-base match
+python scripts/overlap_check.py                 # overlap between test, calibration and classifier training data
+python scripts/time_systems.py --model qwen     # runtime and token cost on 100 test questions
 ```
+
+`overlap_check.py` reads the Genomic Benchmarks training splits from the local `~/.genomic_benchmarks` cache and only reads files. `time_systems.py` writes a new, timestamped file to `experiments/results/timing/` and never overwrites earlier results.
 
 | Paper result | Script |
 |---|---|
@@ -312,6 +329,10 @@ python scripts/compare_baselines.py             # B4 vs B6 head-to-head
 | Classifier accuracy by question type | `baselines/adaptive_knn/eval_classifier_only.py`, `baselines/adaptive_knn/benchmark.py` |
 | Gene lookup: exact vs semantic retrieval | `baselines/generag/calibrate.py`, `baselines/generag/benchmark.py` |
 | Routing behaviour and faithfulness | `baselines/adaptive_knn/benchmark.py` (escalation and `faithful_*` rows) |
+| Ablation: with vs without escalation | `scripts/run_no_escalation.py`, `scripts/compare_escalation.py` |
+| Seen vs unseen sequences | `scripts/seen_unseen.py` |
+| Benchmark overlap checks | `scripts/overlap_check.py` |
+| Runtime and token cost | `scripts/time_systems.py` |
 
 **Metrics.**
 - **Classification:** accuracy on the promoter or enhancer axis that the item is labelled on.
@@ -365,7 +386,7 @@ The router recognises the question templates used in the benchmark: *"Classify t
 | `configs/config.yaml` | Seed (42) and all data, model and result paths, resolved relative to the repository root |
 | `configs/model/omni_dna.yaml` | Base model, checkpoint paths, training hyperparameters, `t1` |
 | `configs/retrieval/kb.yaml` | `vectorstore_dir`, `top_k`, `t2_sequence` |
-| `configs/retrieval_motif/motif.yaml` | JASPAR path, `min_info_content` (1.0 bit/position), `q_threshold` (0.05), `max_hits` (5), `bg_samples` (50,000) |
+| `configs/retrieval_motif/motif.yaml` | JASPAR path, `min_info_content` (1.0 bit/position), `site_threshold` ($10^{-4}$), `max_hits` (5) |
 | `configs/pipeline/llm.yaml` | Default Ollama model, `temperature` (0.1), `timeout`. Each runner sets its own model name. |
 
 ---
@@ -380,7 +401,6 @@ The router recognises the question templates used in the benchmark: *"Classify t
 | `NCBI_API_KEY not found in .env` | Create `.env` from `.env.example` (Section 3) |
 | UCSC or NCBI requests failing | The scripts retry automatically; `fetch_gene_info` resumes from its last checkpoint, so rerun it |
 | CUDA out of memory during training | Lower `batch_size` in `configs/model/omni_dna.yaml` |
-| First motif scan is very slow | Expected: the background cache is being built once (Section 5) |
 
 ---
 
@@ -390,7 +410,7 @@ If you use CisRAG, please cite:
 
 ```bibtex
 @article{rafat2026cisrag,
-  title  = {CisRAG: A Confidence-Routed Agentic RAG System for Cis-Regulatory Element Reasoning},
+  title  = {CisRAG: A Unified Agentic RAG System for Cis-Regulatory Question Answering},
   author = {Rafat, Nabil Walid and Faysal, Sm Azmain},
   year   = {2026}
 }
