@@ -12,19 +12,9 @@ CisRAG answers natural-language questions about a DNA sequence or a gene, such a
 
 A rule-based router decides which sources a question needs. When the classifier is uncertain (confidence below $T_1 = 0.92$, or both heads fire), it **escalates** to the knowledge base for corroboration. Knowledge-base matches below $T_2 = 0.93$ are reported as an explicit **abstention** rather than a nearest-neighbour guess.
 
-```
-question ──► Decompose ──► capability set K
-                              │
-          ┌───────────────────┼────────────────────┐
-          ▼                   ▼                    ▼
-   SeqCls (Omni-DNA)   AnnLookup (KB)        MotifScan (JASPAR)
-          │  ▲                │                    │
-          │  └─ escalate if   │  abstain if        │
-          │     dual or c<T1  │  similarity < T2   │
-          └───────────────────┴────────────────────┘
-                              ▼
-                 evidence E ──► LLM (Qwen2.5 / Llama-3.1) ──► answer
-```
+<p align="center">
+  <img src="assets/cisrag_diagram.png" alt="CisRAG architecture diagram" width="100%">
+</p>
 
 ---
 
