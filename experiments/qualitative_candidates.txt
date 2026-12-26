@@ -1,0 +1,445 @@
+
+====================================================================================================
+CASE 1 - classifier wrong or dual, corrected after KB corroboration  (315 candidates, showing 3)
+====================================================================================================
+
+--- item_00030  type=A  len=251 bp
+gold: label=promoter  gene=nan  motif=nan
+routing: capabilities_used=SeqCls,AnnLookup, escalations_used=1, seqcls_raw_label=dual, seqcls_raw_confidence=0.9730834364891052, annlookup_raw_gene=CCDC180, annlookup_raw_type=promoter, annlookup_raw_similarity=0.9999999403953552, motifscan_raw_top_hit=nan
+QUESTION:
+Classify this sequence: promoter, enhancer, or neither?
+CisRAG RESPONSE:
+### Reasoning
+The SeqCls flagged the sequence for corroboration due to low confidence or dual signal, and AnnLookup confirmed it as a promoter for the gene CCDC180.
+
+### Answer
+- Classification: promoter
+- Confidence: 0.973
+- Gene: CCDC180
+- Function: The protein encoded by this gene contains a coiled-coil domain. Alternative splicing results in multiple transcript variants encoding different isoforms. A single nucleotide polymorphism (SNP) in this gene has been associated with increased susceptibility to Behcet's Disease (PMID: 19442274).
+- Motif: Unknown
+LLM-Only RESPONSE:
+### Reasoning
+The sequence contains multiple runs of GC-rich regions and TATA-like motifs, which are characteristic of promoter regions. The presence of a TATA box-like sequence (TATAA) and the overall GC content are indicative of a promoter.
+
+### Answer
+- Classification: promoter
+- Confidence: 0.95
+- Gene: Unknown
+- Function: Unknown
+
+--- item_00044  type=A  len=251 bp
+gold: label=promoter  gene=nan  motif=nan
+routing: capabilities_used=SeqCls,AnnLookup, escalations_used=1, seqcls_raw_label=dual, seqcls_raw_confidence=0.9557783007621764, annlookup_raw_gene=WWTR1, annlookup_raw_type=promoter, annlookup_raw_similarity=0.9806773066520692, motifscan_raw_top_hit=nan
+QUESTION:
+Classify this sequence: promoter, enhancer, or neither?
+CisRAG RESPONSE:
+### Reasoning
+The SeqCls flagged the sequence as dual with high confidence, and AnnLookup confirmed it as a promoter for the WWTR1 gene with high similarity.
+
+### Answer
+- Classification: promoter
+- Confidence: 0.956
+- Gene: WWTR1
+- Function: Enables transcription coactivator activity. Involved in several processes, including intracellular signal transduction; negative regulation of canonical Wnt signaling pathway; and positive regulation of cell differentiation. Located in cytosol and nuclear body. Is active in nucleus.
+- Motif: Unknown
+LLM-Only RESPONSE:
+### Reasoning
+The sequence shows a high GC content and contains a TATA box-like motif (TATAA) at position 111-115, which is characteristic of a promoter region. However, the presence of multiple AG-rich sequences (e.g., AGGAGG) further downstream suggests potential enhancer activity. Given the combined presence of both promoter and enhancer features, this sequence likely represents a dual role element.
+
+### Answer
+- Classification: dual
+- Confidence: 0.9
+- Gene: Unknown
+- Function: Unknown
+
+--- item_00091  type=A  len=251 bp
+gold: label=promoter  gene=nan  motif=nan
+routing: capabilities_used=SeqCls,AnnLookup, escalations_used=1, seqcls_raw_label=dual, seqcls_raw_confidence=0.9454330205917358, annlookup_raw_gene=NUBPL, annlookup_raw_type=promoter, annlookup_raw_similarity=0.9697037935256958, motifscan_raw_top_hit=nan
+QUESTION:
+Classify this sequence: promoter, enhancer, or neither?
+CisRAG RESPONSE:
+### Reasoning
+The SeqCls flagged the sequence for corroboration due to low confidence or dual signal, and AnnLookup confirmed the sequence as a promoter for the NUBPL gene.
+
+### Answer
+- Classification: promoter
+- Confidence: 0.945
+- Gene: NUBPL
+- Function: This gene encodes a member of the Mrp/NBP35 ATP-binding proteins family. The encoded protein is required for the assembly of the respiratory chain NADH dehydrogenase (complex I), an oligomeric enzymatic complex located in the inner mitochondrial membrane. Mutations in this gene cause mitochondrial complex I deficiency. Alternative splicing results in multiple transcript variants.
+- Motif: Unknown
+LLM-Only RESPONSE:
+### Reasoning
+The sequence does not show a typical TATA box or strong initiator element (Inr) motif, which are common in promoter regions. However, it contains several GC-rich regions and potential binding sites for transcription factors, which are more characteristic of enhancer elements. The overall pattern suggests a complex regulatory region, but the absence of a clear promoter motif makes it less likely to be a promoter.
+
+### Answer
+- Classification: enhancer
+- Confidence: 0.85
+- Gene: Unknown
+- Function: Unknown
+- Motif: Unknown
+
+====================================================================================================
+CASE 2 - Type A: classifier unsure, escalated to KB, final answer correct  (123 candidates, showing 3)
+====================================================================================================
+
+--- item_00393  type=A  len=500 bp
+gold: label=enhancer  gene=nan  motif=nan
+routing: capabilities_used=SeqCls,AnnLookup, escalations_used=1, seqcls_raw_label=enh, seqcls_raw_confidence=0.8242855072021484, annlookup_raw_gene=nan, annlookup_raw_type=nan, annlookup_raw_similarity=0.7523564100265503, motifscan_raw_top_hit=nan
+QUESTION:
+Classify this sequence: promoter, enhancer, or neither?
+CisRAG RESPONSE:
+### Reasoning
+The SeqCls flagged the sequence for corroboration due to low confidence or dual signal, and AnnLookup found no annotated match.
+
+### Answer
+- Classification: enhancer
+- Confidence: 0.824
+- Gene: Unknown — no annotated match found
+- Function: Unknown — no annotated match found
+- Motif: Unknown
+LLM-Only RESPONSE:
+### Reasoning
+The sequence contains a TATA box-like motif (TATAA) at position 111-115, which is a strong indicator of a promoter region. Additionally, the presence of multiple GC-rich regions and a TATA box is characteristic of a canonical promoter sequence.
+
+### Answer
+- Classification: promoter
+- Confidence: 0.95
+- Gene: Unknown
+- Function: Unknown
+
+--- item_00030  type=A  len=251 bp
+gold: label=promoter  gene=nan  motif=nan
+routing: capabilities_used=SeqCls,AnnLookup, escalations_used=1, seqcls_raw_label=dual, seqcls_raw_confidence=0.9730834364891052, annlookup_raw_gene=CCDC180, annlookup_raw_type=promoter, annlookup_raw_similarity=0.9999999403953552, motifscan_raw_top_hit=nan
+QUESTION:
+Classify this sequence: promoter, enhancer, or neither?
+CisRAG RESPONSE:
+### Reasoning
+The SeqCls flagged the sequence for corroboration due to low confidence or dual signal, and AnnLookup confirmed it as a promoter for the gene CCDC180.
+
+### Answer
+- Classification: promoter
+- Confidence: 0.973
+- Gene: CCDC180
+- Function: The protein encoded by this gene contains a coiled-coil domain. Alternative splicing results in multiple transcript variants encoding different isoforms. A single nucleotide polymorphism (SNP) in this gene has been associated with increased susceptibility to Behcet's Disease (PMID: 19442274).
+- Motif: Unknown
+LLM-Only RESPONSE:
+### Reasoning
+The sequence contains multiple runs of GC-rich regions and TATA-like motifs, which are characteristic of promoter regions. The presence of a TATA box-like sequence (TATAA) and the overall GC content are indicative of a promoter.
+
+### Answer
+- Classification: promoter
+- Confidence: 0.95
+- Gene: Unknown
+- Function: Unknown
+
+--- item_00044  type=A  len=251 bp
+gold: label=promoter  gene=nan  motif=nan
+routing: capabilities_used=SeqCls,AnnLookup, escalations_used=1, seqcls_raw_label=dual, seqcls_raw_confidence=0.9557783007621764, annlookup_raw_gene=WWTR1, annlookup_raw_type=promoter, annlookup_raw_similarity=0.9806773066520692, motifscan_raw_top_hit=nan
+QUESTION:
+Classify this sequence: promoter, enhancer, or neither?
+CisRAG RESPONSE:
+### Reasoning
+The SeqCls flagged the sequence as dual with high confidence, and AnnLookup confirmed it as a promoter for the WWTR1 gene with high similarity.
+
+### Answer
+- Classification: promoter
+- Confidence: 0.956
+- Gene: WWTR1
+- Function: Enables transcription coactivator activity. Involved in several processes, including intracellular signal transduction; negative regulation of canonical Wnt signaling pathway; and positive regulation of cell differentiation. Located in cytosol and nuclear body. Is active in nucleus.
+- Motif: Unknown
+LLM-Only RESPONSE:
+### Reasoning
+The sequence shows a high GC content and contains a TATA box-like motif (TATAA) at position 111-115, which is characteristic of a promoter region. However, the presence of multiple AG-rich sequences (e.g., AGGAGG) further downstream suggests potential enhancer activity. Given the combined presence of both promoter and enhancer features, this sequence likely represents a dual role element.
+
+### Answer
+- Classification: dual
+- Confidence: 0.9
+- Gene: Unknown
+- Function: Unknown
+
+====================================================================================================
+CASE 3 - held-out gene: CisRAG abstains, LLM-Only invents a gene  (173 candidates, showing 3)
+====================================================================================================
+
+--- item_01232  type=B  len=0 bp
+gold: label=None  gene=nan  motif=nan
+routing: capabilities_used=AnnLookup, escalations_used=0, seqcls_raw_label=nan, seqcls_raw_confidence=nan, annlookup_raw_gene=nan, annlookup_raw_type=nan, annlookup_raw_similarity=0.0, motifscan_raw_top_hit=nan
+QUESTION:
+What is known about the regulatory role of gene PARVA?
+CisRAG RESPONSE:
+### Reasoning
+AnnLookup found no annotated match for the gene PARVA.
+
+### Answer
+- Gene: Unknown — no annotated match found
+- Function: Unknown — no annotated match found
+LLM-Only RESPONSE:
+### Reasoning
+PARVA (Parvin) is known to be involved in cell adhesion and signaling pathways, but its direct regulatory role in transcription is not well-documented in the literature.
+
+### Answer
+- Gene: PARVA
+- Function: Unknown
+
+--- item_01181  type=B  len=0 bp
+gold: label=None  gene=nan  motif=nan
+routing: capabilities_used=AnnLookup, escalations_used=0, seqcls_raw_label=nan, seqcls_raw_confidence=nan, annlookup_raw_gene=nan, annlookup_raw_type=nan, annlookup_raw_similarity=0.0, motifscan_raw_top_hit=nan
+QUESTION:
+What is known about the regulatory role of gene UNC5D?
+CisRAG RESPONSE:
+### Reasoning
+AnnLookup found no annotated match for the gene UNC5D.
+
+### Answer
+- Gene: Unknown — no annotated match found
+- Function: Unknown — no annotated match found
+LLM-Only RESPONSE:
+### Reasoning
+UNC5D is known to be involved in axon guidance and neuronal development. Its regulatory role is associated with the development of the nervous system, particularly in the guidance of axons during neural development.
+
+### Answer
+- Gene: UNC5D
+- Function: Axon guidance and neuronal development
+
+--- item_01146  type=B  len=0 bp
+gold: label=None  gene=nan  motif=nan
+routing: capabilities_used=AnnLookup, escalations_used=0, seqcls_raw_label=nan, seqcls_raw_confidence=nan, annlookup_raw_gene=nan, annlookup_raw_type=nan, annlookup_raw_similarity=0.0, motifscan_raw_top_hit=nan
+QUESTION:
+What is known about the regulatory role of gene LIPH?
+CisRAG RESPONSE:
+### Reasoning
+AnnLookup found no annotated match for gene LIPH.
+
+### Answer
+- Gene: Unknown — no annotated match found
+- Function: Unknown — no annotated match found
+LLM-Only RESPONSE:
+### Reasoning
+LIPH (Long-chain fatty acyl-CoA synthetase 1) is known to play a role in fatty acid metabolism. Its regulatory elements are likely to be involved in controlling the expression of genes related to lipid metabolism and energy homeostasis.
+
+### Answer
+- Gene: LIPH
+- Function: Involved in fatty acid metabolism and lipid homeostasis.
+
+====================================================================================================
+CASE 4 - compositional C-2: classification + motif from memelite; LLM-Only guesses  (262 candidates, showing 3)
+====================================================================================================
+
+--- item_01937  type=C-2  len=251 bp
+gold: label=promoter  gene=PNPLA8  motif=PATZ1
+routing: capabilities_used=SeqCls,MotifScan,AnnLookup, escalations_used=1, seqcls_raw_label=dual, seqcls_raw_confidence=0.9499199390411376, annlookup_raw_gene=PNPLA8, annlookup_raw_type=promoter, annlookup_raw_similarity=1.000000238418579, motifscan_raw_top_hit=PATZ1
+QUESTION:
+1. Classify this sequence: promoter, enhancer, or neither?
+2. Which TF binding motif is present? Options: ZNF865, PATZ1, ZNF341, ZNF215
+CisRAG RESPONSE:
+### Reasoning
+The SeqCls flagged this sequence for corroboration with a low confidence dual signal. AnnLookup confirmed it as a promoter for the PNPLA8 gene. MotifScan found significant hits for PATZ1, ZBED4, ZNF672, PAX2, and ZNF841.
+
+### Answer
+- Classification: promoter
+- Confidence: 0.950
+- Gene: PNPLA8
+- Function: This gene encodes a member of the patatin-like phospholipase domain containing protein family. Members of this family are phospholipases which catalyze the cleavage of fatty acids from membrane phospholipids. The product of this gene is a calcium-independent phospholipase. Mutations in this gene have been associated with mitochondrial myopathy with lactic acidosis. Multiple transcript variants enc
+- Motif: PATZ1
+LLM-Only RESPONSE:
+### Reasoning
+The sequence contains a high GC content and a potential TATA box-like motif (TATA) at approximately position 40-45, which is characteristic of a promoter region. However, the presence of multiple CCG repeats and other motifs suggests it might also have enhancer-like features. Given the length and complexity, it is likely a dual element.
+
+For the TF binding motifs, the sequence shows a potential match for ZNF865, which is known to bind to CCG repeats.
+
+### Answer
+- Classification: dual
+- Confidence: 0.85
+- Gene: Unknown
+- Function: Unknown
+- Motif: ZNF865
+
+--- item_01999  type=C-2  len=195 bp
+gold: label=enhancer  gene=CUBN  motif=EWSR1-FLI1
+routing: capabilities_used=SeqCls,MotifScan,AnnLookup, escalations_used=1, seqcls_raw_label=dual, seqcls_raw_confidence=0.7483835220336914, annlookup_raw_gene=CUBN, annlookup_raw_type=enhancer, annlookup_raw_similarity=1.0000003576278689, motifscan_raw_top_hit=EWSR1-FLI1
+QUESTION:
+1. Classify this sequence: promoter, enhancer, or neither?
+2. Which TF binding motif is present? Options: EWSR1-FLI1, HOXB1, MYB, Nkx2-1
+CisRAG RESPONSE:
+### Reasoning
+The SeqCls output indicates a dual classification with a confidence of 0.748, which is flagged for corroboration. AnnLookup identified the sequence as an enhancer associated with the CUBN gene. MotifScan found significant hits for EWSR1-FLI1, SCRT2, MAFG::NRF1, MAF::NFE2, and SCRT1.
+
+### Answer
+- Classification: dual
+- Confidence: 0.748
+- Gene: CUBN
+- Function: Cubilin (CUBN) acts as a receptor for intrinsic factor-vitamin B12 complexes. The role of receptor is supported by the presence of 27 CUB domains. Cubulin is located within the epithelium of intestine and kidney. Mutations in CUBN may play a role in autosomal recessive megaloblastic anemia. [provided by RefSeq, Jul 2008]
+- Motif: EWSR1-FLI1
+LLM-Only RESPONSE:
+### Reasoning
+The sequence does not show typical motifs for known promoters or enhancers. The GC content is moderate (about 40%), and there are no strong TATA box-like sequences or known enhancer motifs like those for EWSR1-FLI1, HOXB1, MYB, or Nkx2-1. The presence of repetitive TTTTTT sequences is not characteristic of known regulatory elements.
+
+### Answer
+- Classification: neither
+- Confidence: 0.95
+- Gene: Unknown
+- Function: Unknown
+- Motif: Unknown
+
+--- item_01902  type=C-2  len=180 bp
+gold: label=enhancer  gene=ANXA6  motif=Stat2
+routing: capabilities_used=SeqCls,MotifScan,AnnLookup, escalations_used=1, seqcls_raw_label=dual, seqcls_raw_confidence=0.7876683473587036, annlookup_raw_gene=ANXA6, annlookup_raw_type=enhancer, annlookup_raw_similarity=0.9999993443489076, motifscan_raw_top_hit=Stat2
+QUESTION:
+1. Classify this sequence: promoter, enhancer, or neither?
+2. Which TF binding motif is present? Options: DUX4, Stat2, CREB3L4, ZNF708
+CisRAG RESPONSE:
+### Reasoning
+The SeqCls flagged this sequence for corroboration due to low confidence or dual signal. AnnLookup identified the sequence as an enhancer associated with the ANXA6 gene. MotifScan found significant hits for Stat2 and other motifs.
+
+### Answer
+- Classification: enhancer
+- Confidence: 0.788
+- Gene: ANXA6
+- Function: Annexin VI belongs to a family of calcium-dependent membrane and phosphlipid binding proteins. Several members of the annexin family have been implicated in membrane-related events along exocytotic and endocytotic pathways.
+- Motif: Stat2
+LLM-Only RESPONSE:
+### Reasoning
+The sequence contains a TATA box-like motif (TATAAG) at position 16-21, which is a common feature of promoters. Additionally, the presence of multiple GC-rich regions and a TATA box suggests this sequence is likely a promoter. No clear enhancer motifs are evident in this sequence.
+
+### Answer
+- Classification: promoter
+- Confidence: 0.95
+- Gene: Unknown
+- Function: Unknown
+- Motif: TATA box (promoter element)
+
+====================================================================================================
+CASE 5 - gene lookup: exact match correct, GeneRAG-L returns a similar but wrong gene  (14 candidates, showing 3)
+====================================================================================================
+
+--- item_00900  type=B  len=0 bp
+gold: label=None  gene=DGKD  motif=nan
+routing: capabilities_used=AnnLookup, escalations_used=0, seqcls_raw_label=nan, seqcls_raw_confidence=nan, annlookup_raw_gene=DGKD, annlookup_raw_type=promoter, annlookup_raw_similarity=1.0, motifscan_raw_top_hit=nan
+QUESTION:
+What is known about the regulatory role of gene DGKD?
+CisRAG RESPONSE:
+### Reasoning
+The gene DGKD was queried using AnnLookup, which provided detailed information including its regulatory role as a promoter.
+
+### Answer
+- Classification: promoter
+- Confidence: 1.000
+- Gene: DGKD
+- Function: This gene encodes a cytoplasmic enzyme that phosphorylates diacylglycerol to produce phosphatidic acid. Diacylglycerol and phosphatidic acid are two lipids that act as second messengers in signaling cascades. Their cellular concentrations are regulated by the encoded protein, and so it is thought to play an important role in cellular signal transduction.
+- Motif: Unknown
+GeneRAG-L RESPONSE:
+### Reasoning
+The sequence was not evaluated, but AnnLookup provided information about the gene DGKB.
+
+### Answer
+- Classification: promoter
+- Confidence: 0.820
+- Gene: DGKB
+- Function: Diacylglycerol kinases (DGKs) are regulators of the intracellular concentration of the second messenger diacylglycerol (DAG) and thus play a key role in cellular processes.
+- Motif: Unknown
+
+--- item_00806  type=B  len=0 bp
+gold: label=None  gene=MED9  motif=nan
+routing: capabilities_used=AnnLookup, escalations_used=0, seqcls_raw_label=nan, seqcls_raw_confidence=nan, annlookup_raw_gene=MED9, annlookup_raw_type=promoter, annlookup_raw_similarity=1.0, motifscan_raw_top_hit=nan
+QUESTION:
+What is known about the regulatory role of gene MED9?
+CisRAG RESPONSE:
+### Reasoning
+The gene MED9 is annotated as a promoter and is part of the multiprotein Mediator complex, which is a coactivator required for activation of RNA polymerase II transcription.
+
+### Answer
+- Classification: promoter
+- Confidence: 1.000
+- Gene: MED9
+- Function: The multiprotein Mediator complex is a coactivator required for activation of RNA polymerase II transcription by DNA bound transcription factors.
+- Motif: Unknown
+GeneRAG-L RESPONSE:
+### Reasoning
+The gene MED9 was queried in the AnnLookup component and found to be MED19, which is a promoter. No other components were evaluated.
+
+### Answer
+- Classification: promoter
+- Confidence: 0.790
+- Gene: MED19
+- Function: The protein encoded by this gene is a subunit of the Mediator complex, which binds to gene-specific regulatory factors and provides support for the basal RNA polymerase II transcription machinery. This gene has been implicated in the growth of several types of cancer, and inhibition of its expression inhibits the growth and spread of these cancers.
+- Motif: Unknown
+
+--- item_00614  type=B  len=0 bp
+gold: label=None  gene=MAPK12  motif=nan
+routing: capabilities_used=AnnLookup, escalations_used=0, seqcls_raw_label=nan, seqcls_raw_confidence=nan, annlookup_raw_gene=MAPK12, annlookup_raw_type=promoter, annlookup_raw_similarity=1.0, motifscan_raw_top_hit=nan
+QUESTION:
+What is known about the regulatory role of gene MAPK12?
+CisRAG RESPONSE:
+### Reasoning
+The gene MAPK12 was queried using AnnLookup, which returned a match with a promoter classification and high confidence.
+
+### Answer
+- Classification: promoter
+- Confidence: 1.000
+- Gene: MAPK12
+- Function: Activation of members of the mitogen-activated protein kinase family is a major mechanism for transduction of extracellular signals. Stress-activated protein kinases are one subclass of MAP kinases. The protein encoded by this gene functions as a signal transducer during differentiation of myoblasts to myotubes.
+- Motif: Unknown
+GeneRAG-L RESPONSE:
+### Reasoning
+The evidence provided by AnnLookup indicates that MAPK12 is annotated as a promoter for the gene MAP3K12.
+
+### Answer
+- Classification: promoter
+- Confidence: 0.817
+- Gene: MAP3K12
+- Function: This gene encodes a member of the serine/threonine protein kinase family. This kinase contains a leucine-zipper domain and is predominately expressed in neuronal cells. The phosphorylation state of this kinase in synaptic terminals was shown to be regulated by membrane depolarization via calcineurin. This kinase forms heterodimers with leucine zipper containing transcription factors, such as cAMP
+- Motif: Unknown
+
+====================================================================================================
+CASE 6 - failure: CisRAG classification still wrong  (613 candidates, showing 3)
+====================================================================================================
+
+--- item_01592  type=C-1  len=287 bp
+gold: label=enhancer  gene=nan  motif=nan
+routing: capabilities_used=SeqCls,AnnLookup, escalations_used=0, seqcls_raw_label=dual, seqcls_raw_confidence=0.9380483627319336, annlookup_raw_gene=nan, annlookup_raw_type=nan, annlookup_raw_similarity=0.761394202709198, motifscan_raw_top_hit=nan
+QUESTION:
+1. Classify this sequence: promoter, enhancer, or neither?
+2. Which gene does this region belong to?
+CisRAG RESPONSE:
+### Reasoning
+The SeqCls flagged the sequence for corroboration due to a dual signal with low confidence. AnnLookup found no annotated match.
+
+### Answer
+- Classification: dual
+- Confidence: 0.938
+- Gene: Unknown — no annotated match found
+- Function: Unknown — no annotated match found
+- Motif: Unknown
+
+--- item_00414  type=A  len=500 bp
+gold: label=enhancer  gene=nan  motif=nan
+routing: capabilities_used=SeqCls,AnnLookup, escalations_used=1, seqcls_raw_label=dual, seqcls_raw_confidence=0.8177642226219177, annlookup_raw_gene=nan, annlookup_raw_type=nan, annlookup_raw_similarity=0.7915608286857605, motifscan_raw_top_hit=nan
+QUESTION:
+Classify this sequence: promoter, enhancer, or neither?
+CisRAG RESPONSE:
+### Reasoning
+The SeqCls flagged the sequence for corroboration due to a dual signal with low confidence. AnnLookup found no annotated match.
+
+### Answer
+- Classification: dual
+- Confidence: 0.818
+- Gene: Unknown — no annotated match found
+- Function: Unknown — no annotated match found
+- Motif: Unknown
+
+--- item_00445  type=A  len=500 bp
+gold: label=enhancer  gene=nan  motif=nan
+routing: capabilities_used=SeqCls, escalations_used=0, seqcls_raw_label=pro, seqcls_raw_confidence=0.9999653100967408, annlookup_raw_gene=nan, annlookup_raw_type=nan, annlookup_raw_similarity=nan, motifscan_raw_top_hit=nan
+QUESTION:
+Classify this sequence: promoter, enhancer, or neither?
+CisRAG RESPONSE:
+### Reasoning
+The SeqCls component classified the sequence as a promoter with a confidence of 1.000.
+
+### Answer
+- Classification: promoter
+- Confidence: 1.000
+- Gene: Unknown — no annotated match found
+- Function: Unknown — no annotated match found
+- Motif: Unknown

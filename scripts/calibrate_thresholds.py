@@ -70,11 +70,11 @@ def classification_correct(row, resolved):
     if row["is_promoter"] == 1:
         return resolved in ("promoter", "dual")
     if row["is_promoter"] == 0:
-        return resolved != "promoter"
+        return resolved not in ("promoter", "dual")
     if row["is_enhancer"] == 1:
         return resolved in ("enhancer", "dual")
     if row["is_enhancer"] == 0:
-        return resolved != "enhancer"
+        return resolved not in ("enhancer", "dual")
     return None
 
 

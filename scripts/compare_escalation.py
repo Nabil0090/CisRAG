@@ -12,11 +12,11 @@ def paper_correct(row):
     if row["is_promoter"] == 1:
         return cls in ("promoter", "dual")
     if row["is_promoter"] == 0:
-        return cls != "promoter"
+        return cls not in ("promoter", "dual")
     if row["is_enhancer"] == 1:
         return cls in ("enhancer", "dual")
     if row["is_enhancer"] == 0:
-        return cls != "enhancer"
+        return cls not in ("enhancer", "dual")
     return None
 
 

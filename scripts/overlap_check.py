@@ -41,8 +41,8 @@ RAW = {"pro": "promoter", "enh": "enhancer", "nei": "neither", "dual": "dual"}
 def paper_correct(row, cls):
     cls = RAW.get(str(cls).lower(), str(cls).lower())
     if pd.notna(row["is_promoter"]):
-        return cls in ("promoter", "dual") if row["is_promoter"] == 1 else cls != "promoter"
-    return cls in ("enhancer", "dual") if row["is_enhancer"] == 1 else cls != "enhancer"
+        return cls in ("promoter", "dual") if row["is_promoter"] == 1 else cls not in ("promoter", "dual")
+    return cls in ("enhancer", "dual") if row["is_enhancer"] == 1 else cls not in ("enhancer", "dual")
 
 
 def effect(seq, results_dir):
